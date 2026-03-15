@@ -1,29 +1,63 @@
 ---
 title: "Grand Prix 2024"
-date: 2023-12-01
+date: 2023-12-09
 category: "grand-prix"
 tags: ["italia", "milano"]
-excerpt: "Il Grand Prix Italiano 2024 di Vampire: The Eternal Struggle si è tenuto a Milano a dicembre 2023. Un evento imperdibile per tutti i Methuselah pronti a sfidarsi tra intrighi, alleanze precarie e colpi di scena."
-featuredImage: "/images/headers/header-grand-prix.webp"
+excerpt: "Il Grand Prix Italiano 2024 di Vampire: The Eternal Struggle si è tenuto a Milano a dicembre 2023."
+featuredImage: "/images/gallery/gp-2024/gp-2024-085.webp"
 galleryFolder: "gp-2024"
+poster: "/images/gallery/gp-2024/gp-2024-085.webp"
+venue:
+  name: "Wipeout"
+  address: "Via Castelletto 45, Paderno Dugnano (MI)"
+  mapUrl: "https://maps.google.com/?q=Wipeout+via+Castelletto+45+Paderno+Dugnano+MI"
+events:
+  - name: "MAIN EVENT: Italian Grand Prix 2024"
+    date: "9 Dicembre 2023"
+    time: "09:00"
+    format: "Standard Constructed, No Proxies — 3 Round + Finale"
+    archonUrl: "http://bcncrisis.com/tournament/178"
+  - name: "SIDE EVENT: Italian Tour 2023 Stage 9 Milano"
+    date: "8 Dicembre 2023"
+    time: "09:30"
+    format: "Standard Constructed, Proxies Allowed — 2 Round + Finale"
+    archonUrl: "http://bcncrisis.com/tournament/176"
+pricing:
+  - label: "Iscrizione"
+    regular: "25,00 euro"
+payment: "PayPal (amici e parenti) — info@vtesitaly.com"
+registration: "Preiscrizione e decklist obbligatorie"
+contact: "info@vtesitaly.com"
+standingsUrl: "/data/standings-gp-2024.json"
+links: []
+gallerySections:
+  - title: "Preparazione"
+    images:
+      - "/images/gallery/gp-2024/gp-2024-007.webp"
+      - "/images/gallery/gp-2024/gp-2024-009.webp"
+      - "/images/gallery/gp-2024/gp-2024-010.webp"
+    wideImages:
+      - "/images/gallery/gp-2024/gp-2024-010.webp"
+  - title: "Round"
+    images:
+      - "/images/gallery/gp-2024/gp-2024-016.webp"
+      - "/images/gallery/gp-2024/gp-2024-018.webp"
+      - "/images/gallery/gp-2024/gp-2024-020.webp"
+      - "/images/gallery/gp-2024/gp-2024-021.webp"
+  - title: "Finale"
+    images:
+      - "/images/gallery/gp-2024/gp-2024-055.webp"
+      - "/images/gallery/gp-2024/gp-2024-061.webp"
+      - "/images/gallery/gp-2024/gp-2024-063.webp"
+      - "/images/gallery/gp-2024/gp-2024-067.webp"
+      - "/images/gallery/gp-2024/gp-2024-072.webp"
+      - "/images/gallery/gp-2024/gp-2024-073.webp"
+  - title: "Bonus"
+    images:
+      - "/images/gallery/gp-2024/gp-2024-025.webp"
+      - "/images/gallery/gp-2024/gp-2024-027.webp"
+      - "/images/gallery/gp-2024/gp-2024-077.webp"
+      - "/images/gallery/gp-2024/gp-2024-086.webp"
 ---
 
-# Grand Prix 2024
-
-Il **Grand Prix Italiano 2024** di **Vampire: The Eternal Struggle** si è tenuto a **Milano** a **dicembre 2023**.
-
-Un evento imperdibile per tutti i Methuselah pronti a sfidarsi tra **intrighi**, **alleanze precarie** e **colpi di scena**. Torneo valido per il circuito europeo, aperto a tutti i giocatori.
-
----
-
-### La giornata
-
-Milano ha accolto i migliori giocatori italiani per una giornata di competizione ai massimi livelli. Il Grand Prix, il torneo più importante del circuito europeo in Italia, ha visto una partecipazione entusiasta e un livello di gioco eccezionale.
-
-### Round preliminari
-
-Tre turni di sfide serrate, dove ogni punto conta per la classifica e per l'accesso alla finale. I tavoli milanesi si sono animati di strategie audaci, alleanze temporanee e tradimenti improvvisi — il cuore pulsante di VTES.
-
-### Risultati
-
-Un Grand Prix memorabile, con una finale avvincente che ha tenuto tutti col fiato sospeso. Complimenti a tutti i partecipanti e ai finalisti per il livello di gioco dimostrato.
+La **Comunità Italiana di V:TES**, in collaborazione con **Ultra-Pro**, è felice di presentare il **GP 2024** a **Milano**. Una giornata di sfide, alleanze e tradimenti tra i Methuselah più agguerriti del Vecchio Mondo.

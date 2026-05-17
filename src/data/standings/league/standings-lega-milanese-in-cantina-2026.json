@@ -1,1 +1,17 @@
-[]
+[
+  { "rank": 1, "name": "Adriano A.", "fp": null, "lp": 0, "gw": 2, "vp": 7.0, "pp": 1, "bp": 0, "games": 3 },
+  { "rank": 2, "name": "Enrico D.", "fp": null, "lp": 0, "gw": 1, "vp": 6.5, "pp": 1, "bp": 0, "games": 3 },
+  { "rank": 2, "name": "Francesco M.", "fp": null, "lp": 0, "gw": 1, "vp": 3.5, "pp": 1, "bp": 0, "games": 3 },
+  { "rank": 2, "name": "Lorenzo T.", "fp": null, "lp": 0, "gw": 0, "vp": 2.5, "pp": 1, "bp": 0, "games": 3 },
+  { "rank": 2, "name": "Henry Hinde", "fp": null, "lp": 0, "gw": 0, "vp": 2.0, "pp": 1, "bp": 0, "games": 3 },
+  { "rank": 6, "name": "Giovanni A.", "fp": null, "lp": 0, "gw": 0, "vp": 1.5, "pp": 1, "bp": 0, "games": 2 },
+  { "rank": 6, "name": "Manuel S.", "fp": null, "lp": 0, "gw": 0, "vp": 1.5, "pp": 1, "bp": 0, "games": 2 },
+  { "rank": 8, "name": "Alessandro L.", "fp": null, "lp": 0, "gw": 0, "vp": 1.5, "pp": 1, "bp": 0, "games": 2 },
+  { "rank": 9, "name": "Guido C.", "fp": null, "lp": 0, "gw": 0, "vp": 1.0, "pp": 1, "bp": 0, "games": 2 },
+  { "rank": 10, "name": "Marco F.", "fp": null, "lp": 0, "gw": 0, "vp": 0.5, "pp": 1, "bp": 0, "games": 2 },
+  { "rank": 11, "name": "Mariolina G.", "fp": null, "lp": 0, "gw": 0, "vp": 0.5, "pp": 1, "bp": 0, "games": 2 },
+  { "rank": 12, "name": "Gianluca M.", "fp": null, "lp": 0, "gw": 0, "vp": 0.5, "pp": 1, "bp": 0, "games": 2 },
+  { "rank": 13, "name": "Daniel P.", "fp": null, "lp": 0, "gw": 0, "vp": 0.0, "pp": 1, "bp": 0, "games": 2 },
+  { "rank": 13, "name": "Dimitrios S.", "fp": null, "lp": 0, "gw": 0, "vp": 0.0, "pp": 1, "bp": 0, "games": 2 },
+  { "rank": 15, "name": "Thomas M.", "fp": null, "lp": 0, "gw": 0, "vp": 0.0, "pp": 1, "bp": 0, "games": 2 }
+]

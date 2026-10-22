@@ -1,0 +1,22 @@
+[
+  { "rank": 1, "name": "Nicola Lonardi", "gw": 1, "vp": 2.5, "fvp": 4, "tp": 156 },
+  { "rank": 2, "name": "Andrea P.", "gw": 2, "vp": 9, "fvp": 1, "tp": 97 },
+  { "rank": 2, "name": "Alessio B.", "gw": 1, "vp": 5, "fvp": 0, "tp": 69 },
+  { "rank": 2, "name": "Emanuele S.", "gw": 1, "vp": 2.5, "fvp": 0, "tp": 59 },
+  { "rank": 2, "name": "Andrea P.", "gw": 0, "vp": 2.5, "fvp": 0, "tp": 51 },
+  { "rank": 6, "name": "Arturo Parise", "gw": 1, "vp": 3, "fvp": null, "tp": 25 },
+  { "rank": 7, "name": "Luca S.", "gw": 0, "vp": 1.5, "fvp": null, "tp": 11 },
+  { "rank": 8, "name": "Massimo R.", "gw": 0, "vp": 1.5, "fvp": null, "tp": 11 },
+  { "rank": 8, "name": "Filippo Mengoli", "gw": 0, "vp": 1.5, "fvp": null, "tp": 11 },
+  { "rank": 10, "name": "Tommaso C.", "gw": 0, "vp": 1.5, "fvp": null, "tp": 11 },
+  { "rank": 11, "name": "Giulio R.", "gw": 0, "vp": 1, "fvp": null, "tp": 9 },
+  { "rank": 12, "name": "Miro Albertazzi", "gw": 0, "vp": 1, "fvp": null, "tp": 9 },
+  { "rank": 13, "name": "Roberto G.", "gw": 0, "vp": 0.5, "fvp": null, "tp": 7 },
+  { "rank": 14, "name": "Enrico B.", "gw": 0, "vp": 0.5, "fvp": null, "tp": 7 },
+  { "rank": 14, "name": "Simone Parmeggiani", "gw": 0, "vp": 0.5, "fvp": null, "tp": 7 },
+  { "rank": 14, "name": "Stefano T.", "gw": 0, "vp": 0.5, "fvp": null, "tp": 7 },
+  { "rank": 17, "name": "Simone Z.", "gw": 0, "vp": 0, "fvp": null, "tp": 5 },
+  { "rank": 17, "name": "Marco L.", "gw": 0, "vp": 0, "fvp": null, "tp": 5 },
+  { "rank": 19, "name": "Federico N.", "gw": 0, "vp": 0, "fvp": null, "tp": 5 },
+  { "rank": 19, "name": "Luca L.", "gw": 0, "vp": 0, "fvp": null, "tp": 5 }
+]

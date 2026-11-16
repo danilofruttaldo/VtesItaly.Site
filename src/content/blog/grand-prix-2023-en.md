@@ -31,4 +31,4 @@ links: []
 locale: en
 ---
 
-The **Italian V:TES Community** is proud to present the **GP 2023** in **Bologna**. A day of challenges, alliances and betrayals among the fiercest Methuselahs of the Old World.
+The **Italian VTES Community** is proud to present the **GP 2023** in **Bologna**. A day of challenges, alliances and betrayals among the fiercest Methuselahs of the Old World.

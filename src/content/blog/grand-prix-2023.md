@@ -31,4 +31,4 @@ links: []
 locale: it
 ---
 
-La **Comunità Italiana di V:TES** è felice di presentare il **GP 2023** a **Bologna**. Una giornata di sfide, alleanze e tradimenti tra i Methuselah più agguerriti del Vecchio Mondo.
+La **Comunità Italiana di VTES** è felice di presentare il **GP 2023** a **Bologna**. Una giornata di sfide, alleanze e tradimenti tra i Methuselah più agguerriti del Vecchio Mondo.

@@ -55,8 +55,12 @@ document
 
 const dateOf = (c: Element) => c.getAttribute('data-date') || '';
 // Start and last day of the card's event: a multi-day event in progress is
-// not past yet.
-const spanOf = (c: Element) => ({ date: dateOf(c), endDate: c.getAttribute('data-end-date') || undefined });
+// not past yet. A card called off (data-cancelled) is never the next event.
+const spanOf = (c: Element) => ({
+  date: dateOf(c),
+  endDate: c.getAttribute('data-end-date') || undefined,
+  cancelled: c.hasAttribute('data-cancelled'),
+});
 
 function resetHighlight(cards: Element[]) {
   cards.forEach((c) => {

@@ -55,6 +55,13 @@ describe('PostCard temporal markers', () => {
     expect(html).not.toMatch(/post-card__highlight-badge"[^>]*\bhidden\b/);
   });
 
+  it('marks a card called off with data-cancelled, and only that one', async () => {
+    const off = await render({ href: '/foo/', title: 'Off', date: new Date(2026, 10, 15), cancelled: true });
+    expect(off).toMatch(/<a\b(?=[^>]*class="post-card")(?=[^>]*\bdata-cancelled\b)[^>]*>/);
+    const on = await render({ href: '/foo/', title: 'On', date: new Date(2026, 10, 15) });
+    expect(on).not.toContain('data-cancelled');
+  });
+
   it('applies the hidden attribute on the anchor when hidden=true', async () => {
     const html = await render({
       href: '/foo/',

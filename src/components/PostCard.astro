@@ -36,6 +36,9 @@ interface Props {
   /** Server-side hidden state. The runtime script in Base.astro clears this
       when it re-picks the timeline window against the user's real "today". */
   hidden?: boolean;
+  /** Called off: emitted as `data-cancelled`, so the temporal runtime never
+      makes it the highlighted next event. */
+  cancelled?: boolean;
 }
 
 const {
@@ -57,6 +60,7 @@ const {
   hidden = false,
   revealImage,
   revealFrom,
+  cancelled = false,
 } = Astro.props;
 
 const RELEVANT_CATEGORIES = new Set(['tour', 'grand-prix', 'nazionale', 'europeo']);
@@ -93,6 +97,7 @@ const imagePosition = imageAnchor ?? (cardImage === image ? (imageFocus(image) ?
   class:list={['post-card', categoryAccent, highlight && 'post-card--highlight']}
   data-date={isoDate}
   data-end-date={isoEndDate}
+  data-cancelled={cancelled ? '' : undefined}
   hidden={hidden}
 >
   {/* Badge is always emitted (hidden by default) so the client-side temporal

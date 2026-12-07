@@ -9,6 +9,7 @@ import {
 
 const span = (s: { date: string; endDate?: string }) => s;
 const day = (date: string, endDate?: string) => ({ date, endDate });
+const off = (date: string, endDate?: string) => ({ date, endDate, cancelled: true });
 
 describe('timeline: timelineWindow', () => {
   it('centres five items on the next event, future above and past below', () => {
@@ -37,6 +38,39 @@ describe('timeline: timelineWindow', () => {
     expect(w.entries.map((e) => e.date.slice(-5))).toEqual(['11-21', '11-14', '11-07', '11-01', '11-01', '10-24']);
   });
 
+  it('never highlights an item called off: the next live one is the pivot', () => {
+    const items = [day('2026-11-01'), off('2026-11-15'), day('2026-11-22'), day('2026-11-29')];
+    const w = timelineWindow(items, '2026-11-10', span);
+    expect(w.highlightIndices.map((i) => w.entries[i].date)).toEqual(['2026-11-22']);
+    expect(w.entries[w.highlightIndex].date).toBe('2026-11-22');
+    // The cancelled one keeps its chronological place, below the pivot.
+    expect(w.entries.map((e) => e.date.slice(-5))).toEqual(['11-29', '11-22', '11-15', '11-01']);
+  });
+
+  it('keeps the same-day live items highlighted next to a cancelled one', () => {
+    const items = [day('2026-11-01'), off('2026-11-15'), day('2026-11-15')];
+    const w = timelineWindow(items, '2026-11-10', span);
+    expect(w.highlightIndices).toHaveLength(1);
+    expect(w.entries[w.highlightIndex]).toEqual(day('2026-11-15'));
+  });
+
+  it('highlights nothing when every upcoming item is called off', () => {
+    const items = [day('2026-11-01'), off('2026-11-15')];
+    const w = timelineWindow(items, '2026-11-10', span);
+    expect(w.highlightIndex).toBe(-1);
+    expect(w.highlightIndices).toEqual([]);
+    expect(w.entries.map((e) => e.date)).toEqual(['2026-11-15', '2026-11-01']);
+  });
+
+  it('never puts an item already over above the pivot', () => {
+    // A weekend running 29-31 and a one-day event on the 30th: on the 31st
+    // the weekend is under way, the one-day event is over.
+    const items = [day('2026-10-20'), day('2026-10-29', '2026-10-31'), day('2026-10-30'), day('2026-11-07')];
+    const w = timelineWindow(items, '2026-10-31', span);
+    expect(w.entries[w.highlightIndex].date).toBe('2026-10-29');
+    expect(w.entries.map((e) => e.date.slice(-5))).toEqual(['11-07', '10-29', '10-30', '10-20']);
+  });
+
   it('shows the latest five without highlight when everything is past', () => {
     const items = ['01', '02', '03', '04', '05', '06'].map((d) => day(`2026-01-${d}`));
     const w = timelineWindow(items, '2026-12-01', span);
@@ -59,6 +93,16 @@ describe('timeline: past split and next event', () => {
     expect(nextEventIndex(items, '2026-05-02', span)).toBe(1);
     expect(nextEventIndex(items, '2026-01-01', span)).toBe(2);
     expect(nextEventIndex(items, '2026-12-01', span)).toBe(-1);
+  });
+
+  it('skips items called off and keeps an event under way below one already over', () => {
+    const list = [day('2026-12-01'), off('2026-11-15'), day('2026-11-01')];
+    expect(nextEventIndex(list, '2026-11-10', span)).toBe(0);
+    expect(nextEventIndices([off('2026-11-15')], '2026-11-10', span)).toEqual([]);
+    // newest first: the one-day event of the 30th (over) sits above the weekend 29-31.
+    const weekend = [day('2026-10-30'), day('2026-10-29', '2026-10-31')];
+    expect(firstPastIndex(weekend, '2026-10-31', span)).toBe(0);
+    expect(nextEventIndices(weekend, '2026-10-31', span)).toEqual([1]);
   });
 
   it('highlights every next event starting the same day', () => {

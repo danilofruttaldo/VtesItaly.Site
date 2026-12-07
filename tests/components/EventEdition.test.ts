@@ -103,6 +103,21 @@ describe('EventEdition', () => {
     expect(html).toContain('gp-price-cell--regular');
   });
 
+  it('offers no Archon button nor sign-up form for a tournament called off', async () => {
+    // Every tournament of the post cancelled, with an Archon link and a form.
+    const post = pickPost(
+      (p) =>
+        (p.data.locale ?? 'it') === 'it' &&
+        (p.data.events ?? []).length > 0 &&
+        (p.data.events ?? []).every((ev) => ev.cancelled && ev.archonUrl) &&
+        (p.data.links ?? []).some((l) => /forms\.gle|docs\.google\.com\/forms/.test(l.url)),
+    );
+    const html = await renderEdition(post);
+    expect(html).toContain('gp-cancelled');
+    for (const ev of post.data.events ?? []) expect(html).not.toContain(ev.archonUrl!);
+    expect(html).not.toMatch(/forms\.gle|docs\.google\.com\/forms/);
+  });
+
   it('omits data-early-deadline-date when the post has no early deadline', async () => {
     const post = pickPost(
       (p) =>

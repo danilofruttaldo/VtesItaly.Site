@@ -1,6 +1,6 @@
 import type { CollectionEntry } from 'astro:content';
 import type { Locale } from './i18n';
-import { useTranslations } from './i18n';
+import { cancelledTag, useTranslations } from './i18n';
 import { allEventsCancelled, resolvePlatformLabel, stageDisplay } from './status';
 import { postUrl } from './url';
 import { imageFocus, squarestImage } from './image';
@@ -111,15 +111,7 @@ export function roundsLabel(rounds: number, locale: Locale): string {
   return locale === 'en' ? `${rounds} Round${rounds > 1 ? 's' : ''} + Final` : `${rounds} Round + Finale`;
 }
 
-/**
- * "[ANNULLATO] " / "[CANCELLED] ": the tag in front of the title of a
- * tournament called off, on the calendar, the Google calendar and the
- * homepage timeline. In the title because that is the one thing every
- * calendar app shows.
- */
-export function cancelledTag(locale: Locale): string {
-  return `[${useTranslations(locale).status.cancelled.toUpperCase()}] `;
-}
+export { cancelledTag };
 
 /**
  * Extract a flat list of calendar events from blog posts.
@@ -146,10 +138,9 @@ export function extractCalendarEvents(posts: CollectionEntry<'blog'>[], locale: 
       for (let si = 0; si < post.data.stages.length; si++) {
         const stage = post.data.stages[si];
         if (!stage.date) continue;
+        // A stage whose day is not fixed yet says so with `hideDate`.
         if (stage.hideDate) continue;
         const d = new Date(stage.date);
-        // Skip placeholder dates (1st of month without confirmed time)
-        if (d.getUTCDate() === 1 && (!stage.time || stage.time === TIME_TBD)) continue;
         const yearShort = String(d.getUTCFullYear()).slice(2);
         events.push({
           id: `${category}/${post.id}/${isoDate(d)}`,
@@ -182,8 +173,6 @@ export function extractCalendarEvents(posts: CollectionEntry<'blog'>[], locale: 
         if (ev.period) continue;
         const d = new Date(ev.date);
         if (isNaN(d.getTime())) continue;
-        // Skip placeholder dates (1st of month without confirmed time)
-        if (d.getUTCDate() === 1 && (!ev.time || ev.time === TIME_TBD)) continue;
         const isTournament = category === 'grand-prix' || category === 'nazionale' || category === 'tour';
         const endD = ev.endDate ? new Date(ev.endDate) : null;
         const hasEndDate = endD && !isNaN(endD.getTime()) && isoDate(endD) !== isoDate(d);
@@ -293,6 +282,8 @@ export interface TimelineEntry {
   excerpt?: string;
   revealImage?: string; // see CalendarEvent.revealImage
   revealFrom?: string;
+  /** Called off (the stage, or every tournament of the post): never the "next event". */
+  cancelled?: boolean;
 }
 
 /** `object-position` for the card image: only an explicit `imageAnchor` from the
@@ -331,7 +322,6 @@ export function getCommunityTimeline(posts: CollectionEntry<'blog'>[], locale: L
         const stage = post.data.stages[si];
         if (!stage.date || stage.hideDate) continue;
         const d = new Date(stage.date);
-        if (d.getUTCDate() === 1 && (!stage.time || stage.time === TIME_TBD)) continue;
         const yearShort = String(d.getUTCFullYear()).slice(2);
         out.push({
           date: isoDate(d),
@@ -344,6 +334,7 @@ export function getCommunityTimeline(posts: CollectionEntry<'blog'>[], locale: L
           excerpt: stage.description || excerpt,
           revealImage: display[si].revealImage,
           revealFrom: display[si].revealFrom,
+          cancelled: stage.cancelled || undefined,
         });
       }
       continue;
@@ -352,10 +343,12 @@ export function getCommunityTimeline(posts: CollectionEntry<'blog'>[], locale: L
     const postDate = new Date(post.data.date);
     if (isNaN(postDate.getTime())) continue;
     const startIso = isoDate(postDate);
+    const cancelled = allEventsCancelled(post.data.events);
     out.push({
       date: startIso,
       endDate: pickTimelineEndDate(post, startIso),
-      title: (allEventsCancelled(post.data.events) ? cancelledTag(locale) : '') + post.data.title,
+      title: (cancelled ? cancelledTag(locale) : '') + post.data.title,
+      cancelled: cancelled || undefined,
       url,
       category,
       image: baseImage,

@@ -76,10 +76,9 @@ const statusLabels: Record<string, string> = {
   cancelled: t.tour.status_cancelled,
 };
 
+// A stage whose day is not fixed yet has `hideDate` and shows no date at all:
+// the 1st of the month is a real day like any other.
 function formatDate(date: Date): string {
-  if (date.getDate() === 1) {
-    return formatLocalDate(date, locale, { month: 'long', year: 'numeric' });
-  }
   return formatLocalDate(date, locale);
 }
 

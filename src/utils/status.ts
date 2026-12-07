@@ -43,9 +43,10 @@ export function eventStatusOn(date: string, today: string, endDate: string = dat
 
 /**
  * A post whose every tournament was called off (`events[].cancelled`): its
- * page shows "Annullato" in place of the date-driven status, and it leaves
- * the calendar and the homepage timeline. A post with no events is never
- * cancelled; with some cancelled, only those leave the calendar.
+ * page shows "Annullato" in place of the date-driven status, its title is
+ * tagged "[ANNULLATO]" on the timelines and it is never the highlighted next
+ * event. A post with no events is never cancelled; with some cancelled, only
+ * those are tagged on the calendar.
  */
 export function allEventsCancelled(events: { cancelled?: boolean }[] | undefined): boolean {
   return !!events && events.length > 0 && events.every((e) => e.cancelled);

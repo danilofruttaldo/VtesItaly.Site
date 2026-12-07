@@ -264,6 +264,38 @@ describe('url: buildCityCards', () => {
     expect(out.map((c) => c.excerpt)).toEqual(['post-level', 'stage-desc']);
   });
 
+  it('tags cancelled stages and all-cancelled posts like the calendar, per locale', () => {
+    const posts = [
+      post({
+        category: 'tour',
+        tags: ['milano'],
+        title: 'T',
+        date: new Date('2026-01-01'),
+        poster: '/p.webp',
+        excerpt: '-',
+        stages: [
+          { date: new Date('2026-06-14'), cities: ['milano'], image: '/a.webp', name: 'A', cancelled: true },
+          { date: new Date('2026-09-13'), cities: ['milano'], image: '/b.webp', name: 'B' },
+        ],
+      }),
+      post({
+        category: 'comunita',
+        tags: ['milano'],
+        title: 'Sloth',
+        date: new Date('2026-11-15'),
+        excerpt: '',
+        events: [{ name: 'Sloth', date: new Date('2026-11-15'), time: '09:30', cancelled: true }],
+      }),
+    ];
+    const cards = buildCityCards(posts, 'milano', href);
+    expect(cards.map((c) => [c.title, c.cancelled])).toEqual([
+      ['[ANNULLATO] Sloth', true],
+      ['IT26 - B', undefined],
+      ['[ANNULLATO] IT26 - A', true],
+    ]);
+    expect(buildCityCards(posts, 'milano', href, 'en')[0].title).toBe('[CANCELLED] Sloth');
+  });
+
   it('returns results sorted descending by date', () => {
     const out = buildCityCards(
       [

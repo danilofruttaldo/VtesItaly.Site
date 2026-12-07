@@ -1,7 +1,7 @@
 import type { CollectionEntry } from 'astro:content';
-import { computeStageDisplayImages, stageDisplay } from './status';
+import { allEventsCancelled, computeStageDisplayImages, stageDisplay } from './status';
 import { squarestImage } from './image';
-import { translatePostSlug, translateSection, type Locale } from './i18n';
+import { cancelledTag, translatePostSlug, translateSection, type Locale } from './i18n';
 import { isoDate } from './date';
 import { postEndDay } from './post';
 
@@ -52,18 +52,24 @@ export interface CityCardEntry {
   excerpt: string;
   revealImage?: string; // see CalendarEvent.revealImage
   revealFrom?: string;
+  /** Called off (the stage, or every tournament of the post): tagged in the
+      title like the calendar, and never the highlighted next event. */
+  cancelled?: boolean;
 }
 
 /**
  * Build per-city card entries: expands Tour posts so each stage in `citySlug`
  * becomes its own card with the stage date and image. Non-tour posts stay as-is.
- * Output sorted descending by date.
+ * Output sorted descending by date. Cards called off carry the same
+ * "[ANNULLATO]" tag as the calendar (`cancelledTag`).
  */
 export function buildCityCards(
   posts: CollectionEntry<'blog'>[],
   citySlug: string,
   hrefBuilder: (post: CollectionEntry<'blog'>) => string,
+  locale: Locale = 'it',
 ): CityCardEntry[] {
+  const tag = cancelledTag(locale);
   const out: CityCardEntry[] = [];
 
   for (const post of posts) {
@@ -79,7 +85,7 @@ export function buildCityCards(
         const stageImg = display[si].image;
         out.push({
           href: hrefBuilder(post),
-          title: `IT${yearShort} - ${stage.name}`,
+          title: `${stage.cancelled ? tag : ''}IT${yearShort} - ${stage.name}`,
           image: stageImg || squarestImage(post.data.poster, post.data.featuredImage),
           date: new Date(stage.date),
           endDate: isoDate(new Date(stage.date)),
@@ -88,14 +94,17 @@ export function buildCityCards(
           excerpt: stage.description || post.data.excerpt,
           revealImage: display[si].revealImage,
           revealFrom: display[si].revealFrom,
+          cancelled: stage.cancelled || undefined,
         });
       }
       continue;
     }
 
+    const cancelled = allEventsCancelled(post.data.events);
     out.push({
       href: hrefBuilder(post),
-      title: post.data.title,
+      title: (cancelled ? tag : '') + post.data.title,
+      cancelled: cancelled || undefined,
       image: getCardImage(post, citySlug),
       date: new Date(post.data.date),
       endDate: postEndDay(post),

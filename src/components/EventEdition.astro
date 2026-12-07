@@ -5,7 +5,7 @@ import { render } from 'astro:content';
 import type { CollectionEntry } from 'astro:content';
 import type { Locale } from '../utils/i18n';
 import { useTranslations, formatLocalDate } from '../utils/i18n';
-import { resolveLinkLabel, resolvePlatformLabel } from '../utils/status';
+import { allEventsCancelled, resolveLinkLabel, resolvePlatformLabel } from '../utils/status';
 import StandingsTable from './StandingsTable.astro';
 import { loadStandings, type Standing } from '../utils/standings';
 import { composeEventLine, TIME_TBD } from '../utils/calendar';
@@ -101,6 +101,10 @@ const { earlyActive, regularActive } = priceColumns(today, lastEventDayIso, earl
 // Sign-up forms are pointless once the event is over: hidden from the day
 // after its last day, re-checked by the runtime script (temporal.ts).
 const isSignupUrl = (url: string) => /^https:\/\/(forms\.gle\/|docs\.google\.com\/forms\/)/.test(url);
+// Nothing to sign up to for a tournament called off, as in the calendar popup
+// (Calendar.astro): no Archon button for it, and no form once every one is.
+const signupEvents = postEvents.filter((ev) => ev.archonUrl && !ev.cancelled);
+const shownLinks = allEventsCancelled(postEvents) ? links.filter((l) => !isSignupUrl(l.url)) : links;
 ---
 
 {/* Poster / locandina */}
@@ -333,7 +337,7 @@ const isSignupUrl = (url: string) => /^https:\/\/(forms\.gle\/|docs\.google\.com
       </div>
     </div>
   )}
-  {(post.data.registration || postEvents.some((ev) => ev.archonUrl)) && (
+  {(post.data.registration || signupEvents.length > 0) && (
     <div class="gp-row">
       <span class="gp-label">{t.gp.registration_label}</span>
       <div class="gp-value">
@@ -346,24 +350,22 @@ const isSignupUrl = (url: string) => /^https:\/\/(forms\.gle\/|docs\.google\.com
         ) : (
           post.data.registration
         )}
-        {postEvents.some((ev) => ev.archonUrl) && (
+        {signupEvents.length > 0 && (
           <div class="gp-archon-links">
-            {postEvents
-              .filter((ev) => ev.archonUrl)
-              .map((ev) => {
-                const platform = resolvePlatformLabel(ev.archonUrl!);
-                const hasMultiple = postEvents.filter((e) => e.archonUrl).length > 1;
-                return (
-                  <a href={ev.archonUrl} target="_blank" rel="noopener noreferrer" class="gp-link-btn">
-                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
-                      <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6" />
-                      <polyline points="15 3 21 3 21 9" />
-                      <line x1="10" y1="14" x2="21" y2="3" />
-                    </svg>
-                    {hasMultiple ? `${ev.name} - ${platform}` : platform}
-                  </a>
-                );
-              })}
+            {signupEvents.map((ev) => {
+              const platform = resolvePlatformLabel(ev.archonUrl!);
+              const hasMultiple = signupEvents.length > 1;
+              return (
+                <a href={ev.archonUrl} target="_blank" rel="noopener noreferrer" class="gp-link-btn">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6" />
+                    <polyline points="15 3 21 3 21 9" />
+                    <line x1="10" y1="14" x2="21" y2="3" />
+                  </svg>
+                  {hasMultiple ? `${ev.name} - ${platform}` : platform}
+                </a>
+              );
+            })}
           </div>
         )}
       </div>
@@ -407,9 +409,9 @@ const isSignupUrl = (url: string) => /^https:\/\/(forms\.gle\/|docs\.google\.com
 </div>
 
 {/* Link utili */}
-{links.length > 0 && (
+{shownLinks.length > 0 && (
   <div class="gp-links">
-    {links.map((link) => {
+    {shownLinks.map((link) => {
       const isPdf = /\.pdf(?:[?#]|$)/i.test(link.url);
       const isWeb = /^https?:\/\//i.test(link.url) && !isPdf;
       const expires = isSignupUrl(link.url) ? lastEventDayIso : undefined;

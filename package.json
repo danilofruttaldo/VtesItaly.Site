@@ -40,30 +40,30 @@
     "clean": "rimraf dist .astro"
   },
   "dependencies": {
-    "@astrojs/markdown-remark": "^7.3.2",
-    "@astrojs/sitemap": "^3.7.4",
-    "astro": "^7.4.2",
-    "remark-github-blockquote-alert": "^2.1.0",
-    "sharp": "^0.35.4"
+    "@astrojs/markdown-remark": "^7.3.10",
+    "@astrojs/sitemap": "^3.7.7",
+    "astro": "^7.4.14",
+    "remark-github-blockquote-alert": "^2.1.1",
+    "sharp": "^0.35.6"
   },
   "//overrides": "esbuild: aliased to esbuild-wasm (same API, no native binary) because Smart App Control on the dev machine blocks the unsigned esbuild.exe; build-time only, does not affect the static deploy.",
   "overrides": {
     "esbuild": "$esbuild"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.9",
+    "@astrojs/check": "^0.9.12",
     "@eslint/js": "^10.0.1",
-    "@typescript-eslint/eslint-plugin": "^8.71.2",
-    "@typescript-eslint/parser": "^8.71.2",
+    "@typescript-eslint/eslint-plugin": "^8.75.0",
+    "@typescript-eslint/parser": "^8.75.0",
     "@vitest/coverage-v8": "^5.0.4",
     "astro-eslint-parser": "^3.2.0",
     "esbuild": "npm:esbuild-wasm@0.28.2",
-    "eslint": "^10.12.0",
-    "eslint-plugin-astro": "^3.2.1",
-    "eslint-plugin-jsx-a11y-x": "^0.2.0",
-    "pagefind": "^1.5.2",
-    "prettier": "^3.9.10",
-    "prettier-plugin-astro": "^1.1.1",
+    "eslint": "^10.16.0",
+    "eslint-plugin-astro": "^3.2.3",
+    "eslint-plugin-jsx-a11y-x": "^0.2.1",
+    "pagefind": "^1.6.0",
+    "prettier": "^3.10.2",
+    "prettier-plugin-astro": "^1.1.2",
     "rimraf": "^6.1.4",
     "typescript": "^6.0.3",
     "vitest": "^5.0.1"

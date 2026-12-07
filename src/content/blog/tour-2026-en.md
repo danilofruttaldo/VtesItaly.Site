@@ -113,6 +113,7 @@ stages:
     description: 'Sloth waits. Survives, endures, strikes only when needed. A deceptive sin that rewards patience and persistence.'
 
   - name: 'PRIDE'
+    album: 'tour-2026-superbia'
     number: 7
     date: 2026-12-05
     cities: ['firenze', 'prato']

@@ -9,7 +9,7 @@ export async function getStaticPaths() {
   const allPosts = filterByLocale(await getCollection('blog'), 'en');
   return cities.map((city) => {
     const cityTag = city.slug.it;
-    const cards = buildCityCards(allPosts, cityTag, (post) => getEnPostUrl(post));
+    const cards = buildCityCards(allPosts, cityTag, (post) => getEnPostUrl(post), 'en');
     return {
       params: { slug: city.slug.en },
       props: { city, cards },

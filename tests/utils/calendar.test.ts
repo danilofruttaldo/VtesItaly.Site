@@ -250,7 +250,9 @@ describe('getCommunityTimeline', () => {
     ];
     const out = getCommunityTimeline(posts, 'it');
     expect(out.find((e) => e.url.includes('off'))?.title).toBe('[ANNULLATO] Post off');
+    expect(out.find((e) => e.url.includes('off'))?.cancelled).toBe(true);
     expect(out.find((e) => e.url.includes('half'))?.title).toBe('Post half');
+    expect(out.find((e) => e.url.includes('half'))?.cancelled).toBeUndefined();
   });
 
   it('sets endDate spanning the last event date for a multi-day post', () => {
@@ -480,9 +482,11 @@ describe("extractCalendarEvents: time 'tbd'", () => {
     ]);
   });
 
-  it('skips a first-of-month placeholder without a real time', () => {
-    const p = mk('placeholder', 'comunita', [{ name: 'X', date: new Date('2026-11-01'), time: 'tbd' }]);
-    expect(extractCalendarEvents([p], 'it').some((e) => e.id === 'comunita/placeholder/2026-11-01')).toBe(false);
+  it('keeps a real event on the 1st of the month even without a start time', () => {
+    // Undecided days are explicit (`hideDate` on stages, `period` on events):
+    // the 1st of the month is a day like any other.
+    const p = mk('first', 'comunita', [{ name: 'X', date: new Date('2026-11-01'), time: 'tbd' }]);
+    expect(extractCalendarEvents([p], 'it').some((e) => e.id === 'comunita/first/2026-11-01')).toBe(true);
   });
 });
 
@@ -502,7 +506,8 @@ describe('extractCalendarEvents: tour stages', () => {
       stage('Con orario', '2027-02-14', { time: '10:00', format: 'V5', rounds: 3 }),
       stage('Senza orario', '2027-03-14'),
       stage('Orario da definire', '2027-04-14', { time: 'tbd' }),
-      stage('Segnaposto', '2027-05-01'),
+      // The 1st of the month is a real day: only `hideDate` hides a stage.
+      stage('Primo del mese', '2027-05-01'),
       stage('Nascosta', '2027-06-14', { hideDate: true }),
       stage('Annullata', '2027-07-14', { time: '10:00', cancelled: true }),
     ],
@@ -515,13 +520,14 @@ describe('extractCalendarEvents: tour stages', () => {
       'IT27 - Con orario',
       'IT27 - Senza orario',
       'IT27 - Orario da definire',
+      'IT27 - Primo del mese',
       '[ANNULLATO] IT27 - Annullata',
     ]);
-    expect(out.map((e) => !!e.cancelled)).toEqual([false, false, false, true]);
+    expect(out.map((e) => !!e.cancelled)).toEqual([false, false, false, false, true]);
   });
 
   it('keeps a real time and marks missing or tbd times as TBD for the browser script', () => {
-    expect(out.map((e) => e.time)).toEqual(['10:00', 'TBD', 'TBD', '10:00']);
+    expect(out.map((e) => e.time)).toEqual(['10:00', 'TBD', 'TBD', 'TBD', '10:00']);
   });
 
   it('localizes an unannounced format', () => {

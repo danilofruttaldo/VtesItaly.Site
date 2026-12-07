@@ -10,6 +10,7 @@ import type { Locale } from '../utils/i18n';
 import type { CityCardEntry } from '../utils/url';
 import { todayLocalIso } from '../utils/today';
 import { nextEventIndices } from '../utils/timeline';
+import { isoDay } from '../utils/date';
 import { thumbFor } from '../utils/image';
 import { cityOgImage } from '../utils/og';
 
@@ -24,7 +25,12 @@ const t = useTranslations(locale);
 
 // Past = over by its last day; the runtime (temporal.ts) re-runs this.
 const today = todayLocalIso();
-const nextEventIdxs = nextEventIndices(cards, today, (c) => ({ date: c.endDate }));
+// Same span as the runtime (temporal.ts): start day, last day, called off.
+const nextEventIdxs = nextEventIndices(cards, today, (c) => ({
+  date: isoDay(c.date),
+  endDate: c.endDate,
+  cancelled: c.cancelled,
+}));
 ---
 
 <Base title={city.name[locale]} description={city.description[locale]} ogImage={cityOgImage(city.headerImage)}>
@@ -212,6 +218,7 @@ const nextEventIdxs = nextEventIndices(cards, today, (c) => ({ date: c.endDate }
                 endDate={new Date(card.endDate)}
                 revealImage={card.revealImage}
                 revealFrom={card.revealFrom}
+                cancelled={card.cancelled}
                 category={card.category}
                 tags={card.tags}
                 excerpt={card.excerpt}

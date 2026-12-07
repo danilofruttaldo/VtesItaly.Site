@@ -15,6 +15,16 @@ export function useTranslations(locale: Locale) {
   return translations[locale];
 }
 
+/**
+ * "[ANNULLATO] " / "[CANCELLED] ": the tag in front of the title of a
+ * tournament called off, on the calendar, the Google calendar, the homepage
+ * timeline and the principato pages. In the title because that is the one
+ * thing every calendar app shows.
+ */
+export function cancelledTag(locale: Locale): string {
+  return `[${translations[locale].status.cancelled.toUpperCase()}] `;
+}
+
 const NON_DEFAULT_LOCALES = LOCALES.filter((l): l is Exclude<Locale, typeof DEFAULT_LOCALE> => l !== DEFAULT_LOCALE);
 
 export function getLocaleFromUrl(url: URL): Locale {

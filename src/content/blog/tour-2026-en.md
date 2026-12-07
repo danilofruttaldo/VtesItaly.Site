@@ -114,6 +114,7 @@ stages:
 
   - name: 'PRIDE'
     album: 'tour-2026-superbia'
+    videos: 'https://www.youtube.com/watch?v=7NCBA8qW7Ko'
     number: 7
     date: 2026-12-05
     cities: ['firenze', 'prato']

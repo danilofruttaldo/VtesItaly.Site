@@ -1,6 +1,157 @@
 {
   "albums": [
     {
+      "slug": "tour-2026-superbia",
+      "title": "IT26 - SUPERBIA",
+      "date": "2026-12-05",
+      "city": "firenze",
+      "url": "https://foto.vtesitaly.com/tour-2026-superbia/",
+      "event": "https://vtesitaly.com/tour/tour-2026/",
+      "cover": "https://foto.vtesitaly.com/p/tour-2026-superbia/cover-thumb.webp",
+      "photos": [
+        {
+          "src": "https://foto.vtesitaly.com/p/tour-2026-superbia/tour-2026-superbia-torneo-01.webp",
+          "thumb": "https://foto.vtesitaly.com/p/tour-2026-superbia/tour-2026-superbia-torneo-01-thumb.webp",
+          "width": 1600,
+          "height": 1200,
+          "section": "Turni di gioco"
+        },
+        {
+          "src": "https://foto.vtesitaly.com/p/tour-2026-superbia/tour-2026-superbia-torneo-02.webp",
+          "thumb": "https://foto.vtesitaly.com/p/tour-2026-superbia/tour-2026-superbia-torneo-02-thumb.webp",
+          "width": 1600,
+          "height": 1200,
+          "section": "Turni di gioco"
+        },
+        {
+          "src": "https://foto.vtesitaly.com/p/tour-2026-superbia/tour-2026-superbia-torneo-03.webp",
+          "thumb": "https://foto.vtesitaly.com/p/tour-2026-superbia/tour-2026-superbia-torneo-03-thumb.webp",
+          "width": 1600,
+          "height": 1200,
+          "section": "Turni di gioco"
+        },
+        {
+          "src": "https://foto.vtesitaly.com/p/tour-2026-superbia/tour-2026-superbia-torneo-04.webp",
+          "thumb": "https://foto.vtesitaly.com/p/tour-2026-superbia/tour-2026-superbia-torneo-04-thumb.webp",
+          "width": 1600,
+          "height": 1200,
+          "section": "Turni di gioco"
+        },
+        {
+          "src": "https://foto.vtesitaly.com/p/tour-2026-superbia/tour-2026-superbia-torneo-05.webp",
+          "thumb": "https://foto.vtesitaly.com/p/tour-2026-superbia/tour-2026-superbia-torneo-05-thumb.webp",
+          "width": 1600,
+          "height": 1200,
+          "section": "Turni di gioco"
+        },
+        {
+          "src": "https://foto.vtesitaly.com/p/tour-2026-superbia/tour-2026-superbia-torneo-06.webp",
+          "thumb": "https://foto.vtesitaly.com/p/tour-2026-superbia/tour-2026-superbia-torneo-06-thumb.webp",
+          "width": 1600,
+          "height": 1200,
+          "section": "Turni di gioco"
+        },
+        {
+          "src": "https://foto.vtesitaly.com/p/tour-2026-superbia/tour-2026-superbia-torneo-07.webp",
+          "thumb": "https://foto.vtesitaly.com/p/tour-2026-superbia/tour-2026-superbia-torneo-07-thumb.webp",
+          "width": 1600,
+          "height": 1200,
+          "section": "Turni di gioco"
+        },
+        {
+          "src": "https://foto.vtesitaly.com/p/tour-2026-superbia/tour-2026-superbia-torneo-08.webp",
+          "thumb": "https://foto.vtesitaly.com/p/tour-2026-superbia/tour-2026-superbia-torneo-08-thumb.webp",
+          "width": 1600,
+          "height": 1200,
+          "section": "Turni di gioco"
+        },
+        {
+          "src": "https://foto.vtesitaly.com/p/tour-2026-superbia/tour-2026-superbia-torneo-09.webp",
+          "thumb": "https://foto.vtesitaly.com/p/tour-2026-superbia/tour-2026-superbia-torneo-09-thumb.webp",
+          "width": 1600,
+          "height": 1200,
+          "section": "Turni di gioco"
+        },
+        {
+          "src": "https://foto.vtesitaly.com/p/tour-2026-superbia/tour-2026-superbia-intorno-01.webp",
+          "thumb": "https://foto.vtesitaly.com/p/tour-2026-superbia/tour-2026-superbia-intorno-01-thumb.webp",
+          "width": 1600,
+          "height": 1200,
+          "section": "Intorno al torneo"
+        },
+        {
+          "src": "https://foto.vtesitaly.com/p/tour-2026-superbia/tour-2026-superbia-intorno-02.webp",
+          "thumb": "https://foto.vtesitaly.com/p/tour-2026-superbia/tour-2026-superbia-intorno-02-thumb.webp",
+          "width": 1600,
+          "height": 1200,
+          "section": "Intorno al torneo"
+        },
+        {
+          "src": "https://foto.vtesitaly.com/p/tour-2026-superbia/tour-2026-superbia-firenze-01.webp",
+          "thumb": "https://foto.vtesitaly.com/p/tour-2026-superbia/tour-2026-superbia-firenze-01-thumb.webp",
+          "width": 1200,
+          "height": 1600,
+          "section": "Firenze"
+        },
+        {
+          "src": "https://foto.vtesitaly.com/p/tour-2026-superbia/tour-2026-superbia-firenze-02.webp",
+          "thumb": "https://foto.vtesitaly.com/p/tour-2026-superbia/tour-2026-superbia-firenze-02-thumb.webp",
+          "width": 1200,
+          "height": 1600,
+          "section": "Firenze"
+        },
+        {
+          "src": "https://foto.vtesitaly.com/p/tour-2026-superbia/tour-2026-superbia-firenze-03.webp",
+          "thumb": "https://foto.vtesitaly.com/p/tour-2026-superbia/tour-2026-superbia-firenze-03-thumb.webp",
+          "width": 1200,
+          "height": 1600,
+          "section": "Firenze"
+        },
+        {
+          "src": "https://foto.vtesitaly.com/p/tour-2026-superbia/tour-2026-superbia-firenze-04.webp",
+          "thumb": "https://foto.vtesitaly.com/p/tour-2026-superbia/tour-2026-superbia-firenze-04-thumb.webp",
+          "width": 1600,
+          "height": 1200,
+          "section": "Firenze"
+        },
+        {
+          "src": "https://foto.vtesitaly.com/p/tour-2026-superbia/tour-2026-superbia-firenze-05.webp",
+          "thumb": "https://foto.vtesitaly.com/p/tour-2026-superbia/tour-2026-superbia-firenze-05-thumb.webp",
+          "width": 1600,
+          "height": 1200,
+          "section": "Firenze"
+        },
+        {
+          "src": "https://foto.vtesitaly.com/p/tour-2026-superbia/tour-2026-superbia-firenze-06.webp",
+          "thumb": "https://foto.vtesitaly.com/p/tour-2026-superbia/tour-2026-superbia-firenze-06-thumb.webp",
+          "width": 1600,
+          "height": 1200,
+          "section": "Firenze"
+        },
+        {
+          "src": "https://foto.vtesitaly.com/p/tour-2026-superbia/tour-2026-superbia-sera-01.webp",
+          "thumb": "https://foto.vtesitaly.com/p/tour-2026-superbia/tour-2026-superbia-sera-01-thumb.webp",
+          "width": 1200,
+          "height": 1600,
+          "section": "Dopo il torneo"
+        },
+        {
+          "src": "https://foto.vtesitaly.com/p/tour-2026-superbia/tour-2026-superbia-sera-02.webp",
+          "thumb": "https://foto.vtesitaly.com/p/tour-2026-superbia/tour-2026-superbia-sera-02-thumb.webp",
+          "width": 1600,
+          "height": 1200,
+          "section": "Dopo il torneo"
+        },
+        {
+          "src": "https://foto.vtesitaly.com/p/tour-2026-superbia/tour-2026-superbia-sera-03.webp",
+          "thumb": "https://foto.vtesitaly.com/p/tour-2026-superbia/tour-2026-superbia-sera-03-thumb.webp",
+          "width": 1600,
+          "height": 1200,
+          "section": "Dopo il torneo"
+        }
+      ]
+    },
+    {
       "slug": "endless-night-2026",
       "title": "La Notte senza Fine",
       "date": "2026-11-07",

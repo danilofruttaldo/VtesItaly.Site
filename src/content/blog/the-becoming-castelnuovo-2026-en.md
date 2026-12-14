@@ -22,6 +22,7 @@ pricing:
   - label: 'Entry fee'
     regular: '€10'
 contact: 'adonati1982@gmail.com'
+standingsUrl: '/ev/the-becoming-2026/standings-the-becoming-2026.json'
 locale: 'en'
 ---
 

@@ -30,6 +30,7 @@ const eventsUrl = `/api/calendar-events-${locale}.json`;
     'grand-prix': t.calendar.cat_gp,
     tour: t.calendar.cat_tour,
     nazionale: t.calendar.cat_nc,
+    europeo: t.calendar.cat_ec,
     comunita: t.calendar.cat_community,
     altro: t.calendar.legend_other,
   })}
@@ -111,6 +112,9 @@ const eventsUrl = `/api/calendar-events-${locale}.json`;
     </span>
     <span class="cal__legend-item">
       <span class="cal__legend-dot" style={`background:${EVENT_COLORS.nazionale.hex}`}></span>NC
+    </span>
+    <span class="cal__legend-item">
+      <span class="cal__legend-dot" style={`background:${EVENT_COLORS.europeo.hex}`}></span>EC
     </span>
     <span class="cal__legend-item">
       <span class="cal__legend-dot" style={`background:${EVENT_COLORS.tour.hex}`}></span>Tour

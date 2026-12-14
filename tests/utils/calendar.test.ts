@@ -548,3 +548,23 @@ describe('extractCalendarEvents duplicates', () => {
     expect(day[0].category).not.toBe('tour');
   });
 });
+
+describe('extractCalendarEvents: European Championship', () => {
+  const mk = (id: string, category: string, date: string, name: string) =>
+    mkPost(id, { date: new Date(date), category, events: [{ name, date: new Date(date), time: '10:00' }] } as Partial<
+      BlogEntry['data']
+    > & { date: Date });
+
+  it('puts the EC on the calendar, but no edition older than the first Italian event', () => {
+    const out = extractCalendarEvents(
+      [
+        mk('gp', 'grand-prix', '2019-11-23', 'GP'),
+        mk('ec-2027', 'europeo', '2027-10-30', 'MAIN EVENT: EC 2027 Day 1'),
+        mk('ec-2018', 'europeo', '2018-10-06', 'MAIN EVENT: EC 2018 Day 1'),
+      ],
+      'it',
+    );
+    expect(out.find((e) => e.id === 'europeo/ec-2027/2027-10-30')?.title).toBe('MAIN EVENT: EC 2027 Day 1');
+    expect(out.some((e) => e.id.startsWith('europeo/ec-2018/'))).toBe(false);
+  });
+});

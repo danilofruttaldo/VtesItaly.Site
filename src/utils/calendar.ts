@@ -164,16 +164,15 @@ export function extractCalendarEvents(posts: CollectionEntry<'blog'>[], locale: 
       }
     }
 
-    // Events array (GP, NC, community events). League game days never enter,
-    // nor the European Championship: an archive of editions abroad, not a
-    // date on the Italian calendar.
-    if (!isLeaguePost(post) && post.data.category !== 'europeo' && post.data.events && post.data.events.length > 0) {
+    // Events array (GP, NC, EC, community events). League game days never enter.
+    if (!isLeaguePost(post) && post.data.events && post.data.events.length > 0) {
       for (const ev of post.data.events) {
         // Skip league period entries (they have period set, or date is not parseable)
         if (ev.period) continue;
         const d = new Date(ev.date);
         if (isNaN(d.getTime())) continue;
-        const isTournament = category === 'grand-prix' || category === 'nazionale' || category === 'tour';
+        const isTournament =
+          category === 'grand-prix' || category === 'nazionale' || category === 'tour' || category === 'europeo';
         const endD = ev.endDate ? new Date(ev.endDate) : null;
         const hasEndDate = endD && !isNaN(endD.getTime()) && isoDate(endD) !== isoDate(d);
 
@@ -230,6 +229,17 @@ export function extractCalendarEvents(posts: CollectionEntry<'blog'>[], locale: 
         }
       }
     }
+  }
+
+  // European Championship: the archive goes back to 1999, the rest of the
+  // calendar to the first Italian event on the site. Older EC editions stay in
+  // the archive only, so the calendar (and its Google mirror) does not reach
+  // back decades for events abroad.
+  const firstYear = events
+    .filter((e) => e.category !== 'europeo')
+    .reduce((y, e) => (e.date.slice(0, 4) < y ? e.date.slice(0, 4) : y), '9999');
+  for (let i = events.length - 1; i >= 0; i--) {
+    if (events[i].category === 'europeo' && events[i].date.slice(0, 4) < firstYear) events.splice(i, 1);
   }
 
   // A Tour stage played as a GP/NC side event is in both posts: one entry per

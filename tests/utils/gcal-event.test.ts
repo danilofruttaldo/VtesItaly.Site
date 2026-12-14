@@ -98,6 +98,7 @@ describe('eventColorKey', () => {
     expect(eventColorKey({ category: 'grand-prix' })).toBe('grand-prix');
     expect(eventColorKey({ category: 'tour' })).toBe('tour');
     expect(eventColorKey({ category: 'nazionale' })).toBe('nazionale');
+    expect(eventColorKey({ category: 'europeo' })).toBe('europeo');
     expect(eventColorKey({ category: 'comunita', tags: ['firenze', 'torneo'] })).toBe('tournament');
     expect(eventColorKey({ category: 'comunita', tags: ['prerelease'] })).toBe('other');
     expect(eventColorKey({ category: 'altro' })).toBe('other');

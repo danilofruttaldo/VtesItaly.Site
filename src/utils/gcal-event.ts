@@ -16,13 +16,20 @@ export const EVENT_COLORS = {
   'grand-prix': { hex: '#CE2B37', colorId: '11' },
   tour: { hex: '#009246', colorId: '10' },
   nazionale: { hex: '#F0E6D3', colorId: '5' },
+  europeo: { hex: '#003399', colorId: '9' }, // EU flag blue, as the EC cards
   tournament: { hex: '#4A90D9', colorId: '7' },
   other: { hex: '#9B59B6', colorId: '3' },
 } as const;
 
 /** Which `EVENT_COLORS` entry an event takes: community contests and pre-releases are "other". */
 export function eventColorKey(ev: { category: string; tags?: string[] }): keyof typeof EVENT_COLORS {
-  if (ev.category === 'grand-prix' || ev.category === 'tour' || ev.category === 'nazionale') return ev.category;
+  if (
+    ev.category === 'grand-prix' ||
+    ev.category === 'tour' ||
+    ev.category === 'nazionale' ||
+    ev.category === 'europeo'
+  )
+    return ev.category;
   if (ev.category === 'comunita') {
     const tags = ev.tags ?? [];
     return tags.includes('contest') || tags.includes('prerelease') ? 'other' : 'tournament';

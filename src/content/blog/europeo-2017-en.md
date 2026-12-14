@@ -6,6 +6,7 @@ category: 'europeo'
 city: 'Berlin'
 players: 155
 winner: 'Danilo T.'
+winnerVekn: '3460018'
 excerpt: '2017 VTES European Championship in Berlin (Germany): champion Danilo T., the first European title for an Italian player.'
 events:
   - name: 'MAIN EVENT: EC 2017 Day 1'

@@ -6,6 +6,7 @@ category: 'europeo'
 city: 'Warsaw'
 players: 125
 winner: 'Ivan C.'
+winnerVekn: '4440001'
 excerpt: '2018 VTES European Championship in Warsaw (Poland): champion Ivan C.; the Italian Nicola L. at the Day 1 final table.'
 events:
   - name: 'MAIN EVENT: EC 2018 Day 1'

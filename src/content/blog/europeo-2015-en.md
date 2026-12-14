@@ -6,6 +6,7 @@ category: 'europeo'
 city: 'Warsaw'
 players: 95
 winner: 'Marcin W.'
+winnerVekn: '4390024'
 excerpt: '2015 VTES European Championship in Warsaw (Poland): champion Marcin W.; two Italians at the final table, Danilo T. and Giulio D.'
 events:
   - name: 'MAIN EVENT: EC 2015 Day 1'

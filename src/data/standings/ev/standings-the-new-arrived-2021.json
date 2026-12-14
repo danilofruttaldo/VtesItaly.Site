@@ -1,10 +1,10 @@
 [
-  { "rank": 1, "name": "Henry Hinde", "gw": 1, "vp": 4, "fvp": 3, "tp": 97 },
-  { "rank": 2, "name": "Paolo Pasqualin", "gw": 1, "vp": 3, "fvp": 1, "tp": 45 },
-  { "rank": 2, "name": "Patrizio Z.", "gw": 1, "vp": 2, "fvp": 0, "tp": 37 },
-  { "rank": 2, "name": "Alain D.", "gw": 0, "vp": 3, "fvp": 0, "tp": 33 },
-  { "rank": 2, "name": "Riccardo Fabiani", "gw": 0, "vp": 3, "fvp": 0, "tp": 33 },
-  { "rank": 6, "name": "Massimo V.", "gw": 0, "vp": 1, "fvp": null, "tp": 9 },
-  { "rank": 7, "name": "Gianluca M.", "gw": 0, "vp": 0, "fvp": null, "tp": 5 },
-  { "rank": 8, "name": "Enrico D.", "gw": 0, "vp": 0, "fvp": null, "tp": 5 }
+  { "rank": 1, "name": "Henry H.", "vekn": "3411111", "gw": 1, "vp": 4, "fvp": 3, "tp": 97 },
+  { "rank": 2, "name": "Paolo P.", "vekn": "3290001", "gw": 1, "vp": 3, "fvp": 1, "tp": 45 },
+  { "rank": 2, "name": "Patrizio Z.", "vekn": "1003874", "gw": 1, "vp": 2, "fvp": 0, "tp": 37 },
+  { "rank": 2, "name": "Alain D.", "vekn": "1003273", "gw": 0, "vp": 3, "fvp": 0, "tp": 33 },
+  { "rank": 2, "name": "Riccardo F.", "vekn": "3180016", "gw": 0, "vp": 3, "fvp": 0, "tp": 33 },
+  { "rank": 6, "name": "Massimo V.", "vekn": "3412312", "gw": 0, "vp": 1, "fvp": null, "tp": 9 },
+  { "rank": 7, "name": "Gianluca M.", "vekn": "3291006", "gw": 0, "vp": 0, "fvp": null, "tp": 5 },
+  { "rank": 8, "name": "Enrico D.", "vekn": "3410097", "gw": 0, "vp": 0, "fvp": null, "tp": 5 }
 ]

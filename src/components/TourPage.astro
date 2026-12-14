@@ -9,8 +9,7 @@ import { mainPages } from '../data/pages';
 import { filterByLocale, useTranslations, formatLocalDate, type Locale } from '../utils/i18n';
 import { postUrl } from '../utils/url';
 import { computeTourStatus } from '../utils/status';
-import { loadStandings } from '../utils/standings';
-import { anonymizeName } from '../utils/anonymize';
+import { loadStandings, playerWithVekn } from '../utils/standings';
 import '../styles/edition-page.css';
 
 interface Props {
@@ -32,7 +31,7 @@ const pastEditions = posts.filter((p) => p !== current);
 // Archive cards: the edition's overall winner, as on the GP/NC archives
 const winnerOf = (post: TourEntry) => {
   const first = loadStandings(post.data.standingsUrl).find((s) => s.rank === 1);
-  return first ? anonymizeName(first.name) : '';
+  return first ? playerWithVekn(first.name, first.vekn) : '';
 };
 
 const tourStatus = computeTourStatus(current?.data.stages || []);

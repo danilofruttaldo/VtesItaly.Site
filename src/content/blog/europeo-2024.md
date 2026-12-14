@@ -6,6 +6,7 @@ category: 'europeo'
 city: 'Varsavia'
 players: 168
 winner: 'Danilo T.'
+winnerVekn: '3460018'
 excerpt: 'Campionato Europeo di VTES 2024 a Varsavia (Polonia): campione Danilo T., secondo titolo europeo; il Day 1 lo vince Simone P.'
 events:
   - name: 'SIDE EVENT: Last Chance Qualifier'

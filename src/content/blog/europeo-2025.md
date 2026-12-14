@@ -6,6 +6,7 @@ category: 'europeo'
 city: 'Aarhus'
 players: 141
 winner: 'Nerijus M.'
+winnerVekn: '1005069'
 excerpt: 'Campionato Europeo di VTES 2025 ad Aarhus (Danimarca): campione Nerijus M.'
 events:
   - name: 'MAIN EVENT: EC 2025 Day 1'

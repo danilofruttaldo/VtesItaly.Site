@@ -1,7 +1,7 @@
 const particles = new Set(['di', 'de', 'del', 'della', 'delle', 'dei', 'degli', 'da', 'lo', 'la', 'le', 'li']);
 
-/** Converts "Filippo Mengoli" → "Filippo M." - keeps single names as-is.
- *  Handles Italian surname particles: "Diego Di Nicolantonio" → "Diego D." */
+/** Converts "Mario Rossi" → "Mario R." - keeps single names as-is.
+ *  Handles Italian surname particles: "Paolo Di Stefano" → "Paolo D." */
 export function anonymizeName(fullName: string): string {
   const parts = fullName.trim().split(/\s+/);
   if (parts.length <= 1) return fullName;

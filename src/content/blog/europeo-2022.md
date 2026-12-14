@@ -6,6 +6,7 @@ category: 'europeo'
 city: 'Helsinki'
 players: 99
 winner: 'Otso S.'
+winnerVekn: '3530054'
 excerpt: 'Campionato Europeo di VTES 2022 a Helsinki (Finlandia): campione Otso S.'
 events:
   - name: 'SIDE EVENT: Last Chance Qualifier'

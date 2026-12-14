@@ -1,9 +1,32 @@
 [
-  { "rank": 1, "name": "Eleonora B.", "fp": 4.0, "lp": 3.4, "gw": 7, "vp": 36.0, "pp": 8, "bp": 4, "games": 16 },
-  { "rank": 2, "name": "Giovanni G.", "fp": 1.0, "lp": 1.2, "gw": 0, "vp": 11.0, "pp": 9, "bp": 1, "games": 18 },
+  {
+    "rank": 1,
+    "name": "Eleonora B.",
+    "vekn": "4860009",
+    "fp": 4.0,
+    "lp": 3.4,
+    "gw": 7,
+    "vp": 36.0,
+    "pp": 8,
+    "bp": 4,
+    "games": 16
+  },
+  {
+    "rank": 2,
+    "name": "Giovanni G.",
+    "vekn": "3020109",
+    "fp": 1.0,
+    "lp": 1.2,
+    "gw": 0,
+    "vp": 11.0,
+    "pp": 9,
+    "bp": 1,
+    "games": 18
+  },
   {
     "rank": 3,
     "name": "Alessandro F.",
+    "vekn": "5080001",
     "fp": 0.0,
     "lp": 1.7,
     "gw": 3,
@@ -12,11 +35,34 @@
     "bp": 2,
     "games": 18
   },
-  { "rank": 4, "name": "Mario B.", "fp": 0.0, "lp": 0.9, "gw": 0, "vp": 5.5, "pp": 9, "bp": 1, "games": 18 },
-  { "rank": 5, "name": "Mirko Z.", "fp": 0.0, "lp": 0.8, "gw": 0, "vp": 2.5, "pp": 7, "bp": 1, "games": 14 },
+  {
+    "rank": 4,
+    "name": "Mario B.",
+    "vekn": "5080002",
+    "fp": 0.0,
+    "lp": 0.9,
+    "gw": 0,
+    "vp": 5.5,
+    "pp": 9,
+    "bp": 1,
+    "games": 18
+  },
+  {
+    "rank": 5,
+    "name": "Mirko Z.",
+    "vekn": "5080003",
+    "fp": 0.0,
+    "lp": 0.8,
+    "gw": 0,
+    "vp": 2.5,
+    "pp": 7,
+    "bp": 1,
+    "games": 14
+  },
   {
     "rank": 6,
-    "name": "Danilo Fruttaldo",
+    "name": "Danilo F.",
+    "vekn": "3020062",
     "fp": null,
     "lp": 1.7,
     "gw": 4,
@@ -25,6 +71,28 @@
     "bp": 0,
     "games": 17
   },
-  { "rank": 7, "name": "Marco L.", "fp": null, "lp": 1.6, "gw": 2, "vp": 5.5, "pp": 3.5, "bp": 0, "games": 7 },
-  { "rank": 8, "name": "Rodolfo E.", "fp": null, "lp": 0.5, "gw": 0, "vp": 0.0, "pp": 3, "bp": 0, "games": 6 }
+  {
+    "rank": 7,
+    "name": "Marco L.",
+    "vekn": "3020128",
+    "fp": null,
+    "lp": 1.6,
+    "gw": 2,
+    "vp": 5.5,
+    "pp": 3.5,
+    "bp": 0,
+    "games": 7
+  },
+  {
+    "rank": 8,
+    "name": "Rodolfo E.",
+    "vekn": "5080004",
+    "fp": null,
+    "lp": 0.5,
+    "gw": 0,
+    "vp": 0.0,
+    "pp": 3,
+    "bp": 0,
+    "games": 6
+  }
 ]

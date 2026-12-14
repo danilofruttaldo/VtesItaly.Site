@@ -60,3 +60,25 @@ describe('standings golden validation', () => {
     });
   }
 });
+
+describe('standings privacy', () => {
+  const row = { rank: 1, gw: 1, vp: 3, fvp: null, tp: 100 };
+  const schema = rowSchemaForPath('src/data/standings/ev/standings-x.json');
+
+  it('accepts "Nome I." with a V:EKN ID', () => {
+    expect(schema.safeParse({ ...row, name: 'Mario R.', vekn: '1234567' }).success).toBe(true);
+  });
+
+  it('accepts a single name and a missing ID', () => {
+    expect(schema.safeParse({ ...row, name: 'Oko' }).success).toBe(true);
+  });
+
+  it('rejects a full surname', () => {
+    expect(schema.safeParse({ ...row, name: 'Mario Rossi' }).success).toBe(false);
+    expect(schema.safeParse({ ...row, name: 'Anna della Valle' }).success).toBe(false);
+  });
+
+  it('rejects a malformed V:EKN ID', () => {
+    expect(schema.safeParse({ ...row, name: 'Mario R.', vekn: '123456' }).success).toBe(false);
+  });
+});

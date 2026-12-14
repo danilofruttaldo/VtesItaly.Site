@@ -12,7 +12,7 @@ import { mainPages } from '../data/pages';
 import { filterByLocale, formatLocalDate, useTranslations } from '../utils/i18n';
 import type { Locale } from '../utils/i18n';
 import { computeEventStatus } from '../utils/status';
-import { getCardMeta, type Standing } from '../utils/standings';
+import { getCardMeta, playerWithVekn, type Standing } from '../utils/standings';
 import { postUrl } from '../utils/url';
 import '../styles/edition-archive.css';
 
@@ -61,16 +61,17 @@ const standingsBySlug: Record<Props['slug'], StandingsModules> = {
 /** Archive card line of a European Championship edition: host city, dates, players, champion. */
 function historyMeta(post: (typeof posts)[number]) {
   if (post.data.category !== 'europeo') return null;
-  const { city, endDate, players, winner, dateApprox } = post.data;
+  const { city, endDate, players, winner, winnerVekn, dateApprox } = post.data;
+  const champion = winner ? playerWithVekn(winner, winnerVekn) : '';
   if (dateApprox)
-    return { city, eventDate: String(post.data.date.getUTCFullYear()), players: players ?? 0, winner: winner ?? '' };
+    return { city, eventDate: String(post.data.date.getUTCFullYear()), players: players ?? 0, winner: champion };
   const end = formatLocalDate(endDate ?? post.data.date, locale);
   // "19–20 settembre 2026"; the start keeps its month when the two differ.
   const sameMonth = endDate && endDate.getUTCMonth() === post.data.date.getUTCMonth();
   const start = endDate
     ? formatLocalDate(post.data.date, locale, sameMonth ? { day: 'numeric' } : { day: 'numeric', month: 'long' })
     : '';
-  return { city, eventDate: start ? `${start}–${end}` : end, players: players ?? 0, winner: winner ?? '' };
+  return { city, eventDate: start ? `${start}–${end}` : end, players: players ?? 0, winner: champion };
 }
 const allStandings = standingsBySlug[slug];
 ---

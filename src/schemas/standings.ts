@@ -20,10 +20,20 @@ import { z } from 'astro/zod';
  *  breakdown object (eg. { gw, vp }). Pass-through to keep JSON faithful. */
 const stageScoreSchema = z.union([z.number(), z.record(z.string(), z.unknown())]);
 
-/** Base shared by every dialect. */
+/** Base shared by every dialect. Players are stored the way the site shows
+ *  them: first name plus surname initial ("Mario R."), never the full name,
+ *  so the public repo holds no surnames. The V:EKN ID tells apart players who
+ *  share the same short name. */
 const baseRowSchema = z.object({
   rank: z.number().int().min(1),
-  name: z.string().min(1),
+  name: z
+    .string()
+    .min(1)
+    .regex(/^\S+(?: \p{Lu}\.)?$/u, 'store "Nome I." (first name and surname initial), not the full name'),
+  vekn: z
+    .string()
+    .regex(/^\d{7}$/, 'V:EKN ID: 7 digits')
+    .optional(),
 });
 
 /** Single-event tournament row (GP, NC, individual events). */

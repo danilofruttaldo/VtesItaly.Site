@@ -6,6 +6,7 @@ category: 'europeo'
 city: 'Heidelberg'
 players: 101
 winner: 'Rubén V.'
+winnerVekn: '3010014'
 excerpt: 'Campionato Europeo di VTES 2004 a Heidelberg (Germania): campione Rubén V.'
 events:
   - name: 'MAIN EVENT: EC 2004'

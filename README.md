@@ -175,9 +175,11 @@ Content uses a Zod discriminated union on `category` (`src/content.config.ts`). 
 
 Tournament standings are stored as JSON in `src/data/standings/` organized by event type (`ev/`, `gp/`, `league/`, `nc/`, `tour/`). Three dialects are recognised by the Zod schema in `src/schemas/standings.ts`:
 
-- **EventStanding** (`gp/`, `nc/`, `ev/`): single-tournament results: `{ rank, name, gw, vp, fvp?, tp }`.
+- **EventStanding** (`gp/`, `nc/`, `ev/`): single-tournament results: `{ rank, name, vekn?, gw, vp, fvp?, tp }`.
 - **TourStanding** (`tour/`): aggregate per-stage breakdown with optional `s1..sN`, `total`, `city`, `away`. Stage scores can be a number or a per-game breakdown object.
-- **LeagueStanding** (`league/`): different point system: `{ rank, name, games, bp, lp, pp, fp? }`.
+- **LeagueStanding** (`league/`): different point system: `{ rank, name, vekn?, games, bp, lp, pp, fp? }`.
+
+Players are never stored by full name. `name` holds the first name and the surname initial, exactly as the site shows it (`"Mario R."`, built like `anonymizeName`: an Italian particle gives the initial, `"Paolo Di Stefano"` → `"Paolo D."`), and `vekn` the player's 7-digit V:EKN ID, taken from Archon, which tells apart players with the same short name. The schema rejects a full surname. Tables show the ID beside the name; archive cards and the European Championship roll of honour write `"Mario R. (1234567)"` (`playerWithVekn`, and `winnerVekn` in the `europeo` frontmatter).
 
 The Week-of-Sabbat file (`ev/standings-wos-2025.json`) is a top-level object, not an array: handled separately by `WosStandings.astro` and intentionally excluded from the schema golden tests.
 

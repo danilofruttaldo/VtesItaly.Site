@@ -7,6 +7,7 @@ import { anonymizeName } from '../utils/anonymize';
 export interface Standing {
   rank: number;
   name: string;
+  vekn?: string;
   gw: number;
   vp: number;
   fvp: number | null;
@@ -44,7 +45,10 @@ const hasFvp = rows.some((s) => s.fvp != null);
       {rows.map((s) => (
         <tr class:list={[s.rank <= 1 && 'gp-standings-winner', s.rank >= 2 && s.rank <= 5 && 'gp-standings-finalist']}>
           <td class="tc">{s.rank}</td>
-          <td>{anonymizeName(s.name)}</td>
+          <td>
+            {anonymizeName(s.name)}
+            {s.vekn && <span class="vekn-id">{s.vekn}</span>}
+          </td>
           <td class="tc">{s.gw}</td>
           <td class="tc">{s.vp}</td>
           {hasFvp && <td class="tc">{s.fvp ?? ''}</td>}

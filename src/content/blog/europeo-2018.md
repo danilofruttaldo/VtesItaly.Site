@@ -6,6 +6,7 @@ category: 'europeo'
 city: 'Varsavia'
 players: 125
 winner: 'Ivan C.'
+winnerVekn: '4440001'
 excerpt: "Campionato Europeo di VTES 2018 a Varsavia (Polonia): campione Ivan C.; l'italiano Nicola L. al tavolo finale del Day 1."
 events:
   - name: 'MAIN EVENT: EC 2018 Day 1'

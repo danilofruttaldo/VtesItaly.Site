@@ -757,3 +757,13 @@ img {
     scroll-behavior: auto !important;
   }
 }
+
+/* V:EKN ID beside a player's short name in standings tables: it tells apart
+   players who share the same "Nome I.". */
+.vekn-id {
+  margin-left: 0.4em;
+  font-size: 0.8em;
+  color: var(--color-muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}

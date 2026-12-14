@@ -335,7 +335,10 @@ function formatStage(val: unknown, isAway: boolean): string {
                 ]}
               >
                 <td class="tc">{s.rank}</td>
-                <td>{anonymizeName(s.name)}</td>
+                <td>
+                  {anonymizeName(s.name)}
+                  {s.vekn && <span class="vekn-id">{s.vekn}</span>}
+                </td>
                 <td class="te-standings-city">{s.city}</td>
                 {Array.from({ length: stageCount }, (_, i) => (
                   <td class:list={['tc', s[`s${i + 1}`] == null && 'te-standings-empty']}>

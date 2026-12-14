@@ -6,6 +6,7 @@ category: 'europeo'
 city: 'Parigi'
 players: 131
 winner: 'Otso S.'
+winnerVekn: '3530054'
 excerpt: 'Campionato Europeo di VTES 2019 a Parigi (Francia): campione Otso S.'
 events:
   - name: 'SIDE EVENT: Draft'

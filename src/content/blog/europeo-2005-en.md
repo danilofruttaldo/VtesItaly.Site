@@ -6,6 +6,7 @@ category: 'europeo'
 city: 'Budapest'
 players: 106
 winner: 'Richard G.'
+winnerVekn: '3030011'
 featuredImage: '/images/comunita/europeo/ec-2005-budapest.webp'
 excerpt: 'November 2005, Vampire: The Eternal Struggle European Championship in Budapest: Mirko A. second at the final table. The photos recovered from the archive.'
 album: 'ec-2005'

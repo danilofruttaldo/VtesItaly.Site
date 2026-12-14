@@ -6,6 +6,7 @@ category: 'europeo'
 city: 'Budapest'
 players: 149
 winner: 'Isak E.'
+winnerVekn: '3380058'
 excerpt: '2012 VTES European Championship in Budapest (Hungary): champion Isak E.'
 events:
   - name: 'MAIN EVENT: EC 2012 Day 1'

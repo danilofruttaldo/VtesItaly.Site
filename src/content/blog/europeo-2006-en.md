@@ -6,6 +6,7 @@ category: 'europeo'
 city: 'Turin'
 players: 94
 winner: 'Anthony C.'
+winnerVekn: '3130117'
 excerpt: '2006 VTES European Championship in Turin: the first EC played in Italy, champion Anthony C.'
 events:
   - name: 'MAIN EVENT: EC 2006 Day 1'

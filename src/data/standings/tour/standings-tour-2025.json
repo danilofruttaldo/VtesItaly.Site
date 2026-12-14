@@ -1,7 +1,8 @@
 [
   {
     "rank": 1,
-    "name": "Federico Ferrarini",
+    "name": "Federico F.",
+    "vekn": "3020081",
     "city": "Bologna",
     "gw": 5,
     "s1": { "gw": 0, "vp": 1.5 },
@@ -14,6 +15,7 @@
   {
     "rank": 2,
     "name": "Tommaso C.",
+    "vekn": "3020116",
     "city": "Bologna",
     "gw": 4,
     "s1": { "gw": 0, "vp": 0.5 },
@@ -26,7 +28,8 @@
   },
   {
     "rank": 3,
-    "name": "Filippo Mengoli",
+    "name": "Filippo M.",
+    "vekn": "3020106",
     "city": "Bologna",
     "gw": 4,
     "s2": { "gw": 0, "vp": 1.5 },
@@ -38,7 +41,8 @@
   },
   {
     "rank": 4,
-    "name": "Leonardo Bensi",
+    "name": "Leonardo B.",
+    "vekn": "4740014",
     "city": "Firenze",
     "gw": 4,
     "s2": { "gw": 1, "vp": 4.5 },
@@ -50,7 +54,8 @@
   },
   {
     "rank": 5,
-    "name": "Giulio De Cicco",
+    "name": "Giulio D.",
+    "vekn": "9970003",
     "city": "Trento",
     "gw": 4,
     "s1": { "gw": 1, "vp": 5 },
@@ -61,6 +66,7 @@
   {
     "rank": 6,
     "name": "Filippo T.",
+    "vekn": "3410079",
     "city": "Milano",
     "gw": 3,
     "s1": { "gw": 2, "vp": 7 },
@@ -69,7 +75,8 @@
   },
   {
     "rank": 7,
-    "name": "Alessandro Donati",
+    "name": "Alessandro D.",
+    "vekn": "4740000",
     "city": "Lucca",
     "gw": 3,
     "s5": { "gw": 0, "vp": 0.5 },
@@ -79,7 +86,8 @@
   },
   {
     "rank": 7,
-    "name": "Diego Di Nicolantonio",
+    "name": "Diego D.",
+    "vekn": "3020124",
     "city": "Bologna",
     "gw": 3,
     "s8": { "gw": 1, "vp": 3.5 },
@@ -89,6 +97,7 @@
   {
     "rank": 9,
     "name": "Enrico D.",
+    "vekn": "3410097",
     "city": "Milano",
     "gw": 3,
     "s2": { "gw": 1, "vp": 4 },
@@ -98,6 +107,7 @@
   {
     "rank": 10,
     "name": "Nicola P.",
+    "vekn": "7910022",
     "city": "Firenze",
     "gw": 2,
     "s3": { "gw": 0, "vp": 4 },
@@ -109,6 +119,7 @@
   {
     "rank": 11,
     "name": "Adriano A.",
+    "vekn": "9650014",
     "city": "Trento",
     "gw": 2,
     "s1": { "gw": 0, "vp": 2.5 },
@@ -119,6 +130,7 @@
   {
     "rank": 11,
     "name": "Leonardo B.",
+    "vekn": "7910024",
     "city": "Firenze",
     "gw": 2,
     "s2": { "gw": 1, "vp": 6 },
@@ -128,6 +140,7 @@
   {
     "rank": 13,
     "name": "Giulio W.",
+    "vekn": "9650015",
     "city": "Trento",
     "gw": 2,
     "s4": { "gw": 2, "vp": 7 },
@@ -137,6 +150,7 @@
   {
     "rank": 13,
     "name": "Jacopo S.",
+    "vekn": "3410074",
     "city": "Milano",
     "gw": 2,
     "s8": { "gw": 2, "vp": 9 },
@@ -144,7 +158,8 @@
   },
   {
     "rank": 15,
-    "name": "Alessandro Spataro",
+    "name": "Alessandro S.",
+    "vekn": "3230051",
     "city": "Roma",
     "gw": 2,
     "s5": { "gw": 1, "vp": 4.5 },
@@ -153,7 +168,8 @@
   },
   {
     "rank": 16,
-    "name": "Nicola Lonardi",
+    "name": "Nicola L.",
+    "vekn": "3750040",
     "city": "Verona",
     "gw": 2,
     "s1": { "gw": 0, "vp": 1 },
@@ -163,6 +179,7 @@
   {
     "rank": 17,
     "name": "Diego P.",
+    "vekn": "3230012",
     "city": "Roma",
     "gw": 2,
     "s7": { "gw": 2, "vp": 6 },
@@ -171,6 +188,7 @@
   {
     "rank": 18,
     "name": "Ivan C.",
+    "vekn": "1004093",
     "city": "Trento",
     "gw": 1,
     "s1": { "gw": 0, "vp": 3 },
@@ -180,6 +198,7 @@
   {
     "rank": 18,
     "name": "Marco B.",
+    "vekn": "3410013",
     "city": "Roma",
     "gw": 1,
     "s5": { "gw": 0, "vp": 4 },
@@ -190,6 +209,7 @@
   {
     "rank": 20,
     "name": "Dario M.",
+    "vekn": "3290014",
     "city": "Torino",
     "gw": 1,
     "s6": { "gw": 0, "vp": 1.5 },
@@ -199,6 +219,7 @@
   {
     "rank": 20,
     "name": "Luca M.",
+    "vekn": "8190009",
     "city": "Modena",
     "gw": 1,
     "s1": { "gw": 0, "vp": 1.5 },
@@ -209,7 +230,8 @@
   },
   {
     "rank": 20,
-    "name": "Paolo Pasqualin",
+    "name": "Paolo P.",
+    "vekn": "3290001",
     "city": "Torino",
     "gw": 1,
     "s4": { "gw": 0, "vp": 1.5 },
@@ -220,6 +242,7 @@
   {
     "rank": 23,
     "name": "Stefano S.",
+    "vekn": "3029999",
     "city": "Bologna",
     "gw": 1,
     "s1": { "gw": 0, "vp": 2.5 },
@@ -228,7 +251,8 @@
   },
   {
     "rank": 24,
-    "name": "Miro Albertazzi",
+    "name": "Miro A.",
+    "vekn": "3020055",
     "city": "Bologna",
     "gw": 1,
     "s1": { "gw": 0, "vp": 0.5 },
@@ -239,6 +263,7 @@
   {
     "rank": 25,
     "name": "Alessio B.",
+    "vekn": "3020120",
     "city": "Bologna",
     "gw": 1,
     "s3": { "gw": 1, "vp": 6 },
@@ -247,6 +272,7 @@
   {
     "rank": 25,
     "name": "Alessandro R.",
+    "vekn": "8190020",
     "city": "Modena",
     "gw": 1,
     "s2": { "gw": 1, "vp": 6 },
@@ -255,6 +281,7 @@
   {
     "rank": 25,
     "name": "Giorgio B.",
+    "vekn": "1966903",
     "city": "Torino",
     "gw": 1,
     "s9": { "gw": 1, "vp": 6 },
@@ -263,6 +290,7 @@
   {
     "rank": 28,
     "name": "Stefano T.",
+    "vekn": "3020018",
     "city": "Bologna",
     "gw": 1,
     "s1": { "gw": 1, "vp": 3 },
@@ -272,7 +300,8 @@
   },
   {
     "rank": 29,
-    "name": "Danny Buset",
+    "name": "Danny B.",
+    "vekn": "3750032",
     "city": "Pordenone",
     "gw": 1,
     "s6": { "gw": 1, "vp": 5 },
@@ -280,7 +309,8 @@
   },
   {
     "rank": 29,
-    "name": "Henry Hinde",
+    "name": "Henry H.",
+    "vekn": "3411111",
     "city": "Milano",
     "gw": 1,
     "s9": { "gw": 1, "vp": 5 },
@@ -289,6 +319,7 @@
   {
     "rank": 29,
     "name": "Stefano B.",
+    "vekn": "4740036",
     "city": "Lucca",
     "gw": 1,
     "s3": { "gw": 1, "vp": 5 },
@@ -297,6 +328,7 @@
   {
     "rank": 29,
     "name": "Stefano C.",
+    "vekn": "8190018",
     "city": "Modena",
     "gw": 1,
     "s1": { "gw": 0, "vp": 2 },
@@ -305,7 +337,8 @@
   },
   {
     "rank": 33,
-    "name": "Arturo Parise",
+    "name": "Arturo P.",
+    "vekn": "3020052",
     "city": "Bologna",
     "gw": 1,
     "s6": { "gw": 1, "vp": 3.5 },
@@ -315,6 +348,7 @@
   {
     "rank": 33,
     "name": "Enrico B.",
+    "vekn": "1000803",
     "city": "Bologna",
     "gw": 1,
     "s2": { "gw": 1, "vp": 4.5 },
@@ -322,7 +356,8 @@
   },
   {
     "rank": 33,
-    "name": "Lorenzo Ferri",
+    "name": "Lorenzo F.",
+    "vekn": "6360002",
     "city": "Prato",
     "gw": 1,
     "s3": { "gw": 0, "vp": 1 },
@@ -332,6 +367,7 @@
   {
     "rank": 33,
     "name": "Niccolò P.",
+    "vekn": "9970019",
     "city": "Massa",
     "gw": 1,
     "s3": { "gw": 1, "vp": 4.5 },
@@ -339,7 +375,8 @@
   },
   {
     "rank": 33,
-    "name": "Simone Parmeggiani",
+    "name": "Simone P.",
+    "vekn": "3020010",
     "city": "Modena",
     "gw": 1,
     "s6": { "gw": 1, "vp": 3 },
@@ -349,6 +386,7 @@
   {
     "rank": 38,
     "name": "Andrea C.",
+    "vekn": "4740044",
     "city": "Lucca",
     "gw": 1,
     "s9": { "gw": 1, "vp": 4 },
@@ -357,6 +395,7 @@
   {
     "rank": 38,
     "name": "Andrea P.",
+    "vekn": "3020016",
     "city": "Bologna",
     "gw": 1,
     "s9": { "gw": 1, "vp": 4 },
@@ -365,6 +404,7 @@
   {
     "rank": 38,
     "name": "Carlo L.",
+    "vekn": "9650009",
     "city": "Trento",
     "gw": 1,
     "s1": { "gw": 0, "vp": 1 },
@@ -374,6 +414,7 @@
   {
     "rank": 38,
     "name": "Gabriele B.",
+    "vekn": "9970001",
     "city": "Massa",
     "gw": 1,
     "s5": { "gw": 0, "vp": 0.5 },
@@ -383,6 +424,7 @@
   {
     "rank": 38,
     "name": "Thomas M.",
+    "vekn": "9650010",
     "city": "Trento",
     "gw": 1,
     "s1": { "gw": 0, "vp": 0.5 },
@@ -393,6 +435,7 @@
   {
     "rank": 38,
     "name": "Vanni B.",
+    "vekn": "3750039",
     "city": "Trento",
     "gw": 1,
     "s1": { "gw": 1, "vp": 4 },
@@ -401,6 +444,7 @@
   {
     "rank": 44,
     "name": "Marco B.",
+    "vekn": "9970014",
     "city": "Massa",
     "gw": 1,
     "s3": { "gw": 0, "vp": 1 },
@@ -410,6 +454,7 @@
   {
     "rank": 44,
     "name": "Simone Z.",
+    "vekn": "3020044",
     "city": "Bologna",
     "gw": 1,
     "s7": { "gw": 1, "vp": 3.5 },
@@ -418,6 +463,7 @@
   {
     "rank": 46,
     "name": "Daniel P.",
+    "vekn": "3410080",
     "city": "Milano",
     "gw": 1,
     "s8": { "gw": 1, "vp": 3 },
@@ -426,6 +472,7 @@
   {
     "rank": 46,
     "name": "Danilo T.",
+    "vekn": "3460018",
     "city": "Genova",
     "gw": 1,
     "s2": { "gw": 1, "vp": 3 },
@@ -433,7 +480,8 @@
   },
   {
     "rank": 46,
-    "name": "Davide Antoni",
+    "name": "Davide A.",
+    "vekn": "7910002",
     "city": "Massa",
     "gw": 1,
     "s3": { "gw": 1, "vp": 3 },
@@ -442,6 +490,7 @@
   {
     "rank": 46,
     "name": "Giulio R.",
+    "vekn": "3020012",
     "city": "Bologna",
     "gw": 1,
     "s9": { "gw": 1, "vp": 3 },
@@ -450,6 +499,7 @@
   {
     "rank": 46,
     "name": "Luca T.",
+    "vekn": "4740029",
     "city": "Lucca",
     "gw": 1,
     "s3": { "gw": 1, "vp": 3 },
@@ -458,6 +508,7 @@
   {
     "rank": 51,
     "name": "Tiziano Z.",
+    "vekn": "3020111",
     "city": "Trento",
     "gw": 1,
     "s1": { "gw": 1, "vp": 2.5 },
@@ -466,6 +517,7 @@
   {
     "rank": 52,
     "name": "Federico N.",
+    "vekn": "1000329",
     "city": "Bologna",
     "gw": 0,
     "s2": { "gw": 0, "vp": 1 },
@@ -477,6 +529,7 @@
   {
     "rank": 53,
     "name": "Gianluca M.",
+    "vekn": "3291006",
     "city": "Torino",
     "gw": 0,
     "s2": { "gw": 0, "vp": 3 },
@@ -487,6 +540,7 @@
   {
     "rank": 54,
     "name": "Francesco L.",
+    "vekn": "7910023",
     "city": "Firenze",
     "gw": 0,
     "s2": { "gw": 0, "vp": 1 },
@@ -497,6 +551,7 @@
   {
     "rank": 55,
     "name": "Fabio G.",
+    "vekn": "9650008",
     "city": "Trento",
     "gw": 0,
     "s1": { "gw": 0, "vp": 2.5 },
@@ -506,6 +561,7 @@
   {
     "rank": 55,
     "name": "Niccolò D.",
+    "vekn": "9650011",
     "city": "Trento",
     "gw": 0,
     "s1": { "gw": 0, "vp": 1.5 },
@@ -517,6 +573,7 @@
   {
     "rank": 57,
     "name": "Emiliano P.",
+    "vekn": "7910020",
     "city": "Firenze",
     "gw": 0,
     "s5": { "gw": 0, "vp": 3 },
@@ -525,6 +582,7 @@
   {
     "rank": 57,
     "name": "Raffaele G.",
+    "vekn": "9970013",
     "city": "Firenze",
     "gw": 0,
     "s4": { "gw": 0, "vp": 1.5 },
@@ -533,7 +591,8 @@
   },
   {
     "rank": 59,
-    "name": "Filippo del Re",
+    "name": "Filippo D.",
+    "vekn": "7910025",
     "city": "Firenze",
     "gw": 0,
     "s5": { "gw": 0, "vp": 0.5 },
@@ -543,7 +602,8 @@
   },
   {
     "rank": 60,
-    "name": "Alessandro Aprigliano",
+    "name": "Alessandro A.",
+    "vekn": "9970007",
     "city": "Genova",
     "gw": 0,
     "s2": { "gw": 0, "vp": 2 },
@@ -552,6 +612,7 @@
   {
     "rank": 60,
     "name": "Andrea P.",
+    "vekn": "3020127",
     "city": "Bologna",
     "gw": 0,
     "s2": { "gw": 0, "vp": 2 },
@@ -560,6 +621,7 @@
   {
     "rank": 60,
     "name": "Favio L.",
+    "vekn": "3460044",
     "city": "Genova",
     "gw": 0,
     "s2": { "gw": 0, "vp": 2 },
@@ -568,6 +630,7 @@
   {
     "rank": 60,
     "name": "Matteo F.",
+    "vekn": "6360004",
     "city": "Prato",
     "gw": 0,
     "s4": { "gw": 0, "vp": 1 },
@@ -577,6 +640,7 @@
   {
     "rank": 60,
     "name": "Michele B.",
+    "vekn": "7910001",
     "city": "Firenze",
     "gw": 0,
     "s5": { "gw": 0, "vp": 2 },
@@ -585,6 +649,7 @@
   {
     "rank": 65,
     "name": "Eleonora B.",
+    "vekn": "4860009",
     "city": "Treviso",
     "gw": 0,
     "s4": { "gw": 0, "vp": 1.5 },
@@ -593,6 +658,7 @@
   {
     "rank": 65,
     "name": "Patrizio S.",
+    "vekn": "3290021",
     "city": "Torino",
     "gw": 0,
     "s8": { "gw": 0, "vp": 1.5 },
@@ -600,7 +666,8 @@
   },
   {
     "rank": 65,
-    "name": "Simone Bertagni",
+    "name": "Simone B.",
+    "vekn": "4740039",
     "city": "Lucca",
     "gw": 0,
     "s3": { "gw": 0, "vp": 1.5 },
@@ -609,6 +676,7 @@
   {
     "rank": 65,
     "name": "Simone M.",
+    "vekn": "3230061",
     "city": "Roma",
     "gw": 0,
     "s7": { "gw": 0, "vp": 1.5 },
@@ -617,6 +685,7 @@
   {
     "rank": 69,
     "name": "Cristiano F.",
+    "vekn": "4740016",
     "city": "Firenze",
     "gw": 0,
     "s3": { "gw": 0, "vp": 1 },
@@ -624,7 +693,8 @@
   },
   {
     "rank": 69,
-    "name": "Danilo Fruttaldo",
+    "name": "Danilo F.",
+    "vekn": "3020062",
     "city": "Treviso",
     "gw": 0,
     "s6": { "gw": 0, "vp": 1 },
@@ -633,6 +703,7 @@
   {
     "rank": 69,
     "name": "Davide B.",
+    "vekn": "4740041",
     "city": "Lucca",
     "gw": 0,
     "s3": { "gw": 0, "vp": 1 },
@@ -641,6 +712,7 @@
   {
     "rank": 69,
     "name": "Giovanni G.",
+    "vekn": "3020109",
     "city": "Bologna",
     "gw": 0,
     "s4": { "gw": 0, "vp": 1 },
@@ -649,6 +721,7 @@
   {
     "rank": 69,
     "name": "Livio B.",
+    "vekn": "4740003",
     "city": "Lucca",
     "gw": 0,
     "s3": { "gw": 0, "vp": 1 },
@@ -657,6 +730,7 @@
   {
     "rank": 69,
     "name": "Massimo V.",
+    "vekn": "3412312",
     "city": "Milano",
     "gw": 0,
     "s8": { "gw": 0, "vp": 1 },
@@ -665,6 +739,7 @@
   {
     "rank": 69,
     "name": "Matteo T.",
+    "vekn": "3410081",
     "city": "Milano",
     "gw": 0,
     "s8": { "gw": 0, "vp": 1 },
@@ -673,6 +748,7 @@
   {
     "rank": 69,
     "name": "Paolo C.",
+    "vekn": "1003965",
     "city": "Pordenone",
     "gw": 0,
     "s4": { "gw": 0, "vp": 1 },
@@ -681,6 +757,7 @@
   {
     "rank": 69,
     "name": "Roberto G.",
+    "vekn": "3290018",
     "city": "Torino",
     "gw": 0,
     "s9": { "gw": 0, "vp": 1 },
@@ -689,6 +766,7 @@
   {
     "rank": 69,
     "name": "Sara B.",
+    "vekn": "6360006",
     "city": "Prato",
     "gw": 0,
     "s3": { "gw": 0, "vp": 1 },
@@ -697,6 +775,7 @@
   {
     "rank": 79,
     "name": "Alessio C.",
+    "vekn": "9650013",
     "city": "Trento",
     "gw": 0,
     "s1": { "gw": 0, "vp": 0.5 },
@@ -705,6 +784,7 @@
   {
     "rank": 79,
     "name": "Damiano G.",
+    "vekn": "8190005",
     "city": "Modena",
     "gw": 0,
     "s2": { "gw": 0, "vp": 0.5 },
@@ -713,6 +793,7 @@
   {
     "rank": 79,
     "name": "Elisa S.",
+    "vekn": "9650001",
     "city": "Trento",
     "gw": 0,
     "s1": { "gw": 0, "vp": 0.5 },
@@ -721,6 +802,7 @@
   {
     "rank": 79,
     "name": "Fabrizio G.",
+    "vekn": "3290999",
     "city": "Torino",
     "gw": 0,
     "s8": { "gw": 0, "vp": 0.5 },
@@ -729,6 +811,7 @@
   {
     "rank": 79,
     "name": "Gianluca B.",
+    "vekn": "8190007",
     "city": "Modena",
     "gw": 0,
     "s2": { "gw": 0, "vp": 0.5 },
@@ -737,6 +820,7 @@
   {
     "rank": 79,
     "name": "Giulio A.",
+    "vekn": "3750050",
     "city": "Pordenone",
     "gw": 0,
     "s4": { "gw": 0, "vp": 0.5 },
@@ -745,6 +829,7 @@
   {
     "rank": 79,
     "name": "Marco V.",
+    "vekn": "3460023",
     "city": "Genova",
     "gw": 0,
     "s5": { "gw": 0, "vp": 0.5 },
@@ -753,6 +838,7 @@
   {
     "rank": 79,
     "name": "Mariolina G.",
+    "vekn": "3750042",
     "city": "Milano",
     "gw": 0,
     "s8": { "gw": 0, "vp": 0.5 },
@@ -761,6 +847,7 @@
   {
     "rank": 79,
     "name": "Tito L.",
+    "vekn": "3180003",
     "city": "Milano",
     "gw": 0,
     "s8": { "gw": 0, "vp": 0.5 },

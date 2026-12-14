@@ -6,6 +6,7 @@ category: 'europeo'
 city: 'Parigi'
 players: 34
 winner: 'Brian M.'
+winnerVekn: '2440009'
 excerpt: "Campionato Europeo di VTES 2010 a Parigi (Francia): campione Brian M.; al tavolo finale del Day 1 l'italiano Gianluca S."
 events:
   - name: 'MAIN EVENT: EC 2010 Day 1'

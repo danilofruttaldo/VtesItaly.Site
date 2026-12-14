@@ -1,14 +1,14 @@
 [
-  { "rank": 1, "name": "Filippo Mengoli", "gw": 2, "vp": 7, "fvp": 3, "tp": 144 },
-  { "rank": 2, "name": "Dominik T.", "gw": 1, "vp": 3, "fvp": 1, "tp": 54 },
-  { "rank": 2, "name": "Denis B.", "gw": 0, "vp": 2, "fvp": 1, "tp": 42 },
-  { "rank": 2, "name": "Marco N.", "gw": 1, "vp": 5, "fvp": 0, "tp": 58 },
-  { "rank": 2, "name": "Davor H.", "gw": 0, "vp": 2, "fvp": 0, "tp": 38 },
-  { "rank": 6, "name": "Danilo Fruttaldo", "gw": 0, "vp": 2, "fvp": null, "tp": 13 },
-  { "rank": 7, "name": "Kristijan K.", "gw": 0, "vp": 1, "fvp": null, "tp": 9 },
-  { "rank": 8, "name": "Paolo C.", "gw": 0, "vp": 1, "fvp": null, "tp": 9 },
-  { "rank": 8, "name": "Lorenzo D.", "gw": 0, "vp": 1, "fvp": null, "tp": 9 },
-  { "rank": 10, "name": "Danny Buset", "gw": 0, "vp": 0, "fvp": null, "tp": 5 },
-  { "rank": 11, "name": "Marco L.", "gw": 0, "vp": 0, "fvp": null, "tp": 5 },
-  { "rank": 11, "name": "Matteo S.", "gw": 0, "vp": 0, "fvp": null, "tp": 5 }
+  { "rank": 1, "name": "Filippo M.", "vekn": "3020106", "gw": 2, "vp": 7, "fvp": 3, "tp": 144 },
+  { "rank": 2, "name": "Dominik T.", "vekn": "3770000", "gw": 1, "vp": 3, "fvp": 1, "tp": 54 },
+  { "rank": 2, "name": "Denis B.", "vekn": "3770058", "gw": 0, "vp": 2, "fvp": 1, "tp": 42 },
+  { "rank": 2, "name": "Marco N.", "vekn": "1003964", "gw": 1, "vp": 5, "fvp": 0, "tp": 58 },
+  { "rank": 2, "name": "Davor H.", "vekn": "3770037", "gw": 0, "vp": 2, "fvp": 0, "tp": 38 },
+  { "rank": 6, "name": "Danilo F.", "vekn": "3020062", "gw": 0, "vp": 2, "fvp": null, "tp": 13 },
+  { "rank": 7, "name": "Kristijan K.", "vekn": "3770062", "gw": 0, "vp": 1, "fvp": null, "tp": 9 },
+  { "rank": 8, "name": "Paolo C.", "vekn": "1003965", "gw": 0, "vp": 1, "fvp": null, "tp": 9 },
+  { "rank": 8, "name": "Lorenzo D.", "vekn": "1005451", "gw": 0, "vp": 1, "fvp": null, "tp": 9 },
+  { "rank": 10, "name": "Danny B.", "vekn": "3750032", "gw": 0, "vp": 0, "fvp": null, "tp": 5 },
+  { "rank": 11, "name": "Marco L.", "vekn": "3020128", "gw": 0, "vp": 0, "fvp": null, "tp": 5 },
+  { "rank": 11, "name": "Matteo S.", "vekn": "3750052", "gw": 0, "vp": 0, "fvp": null, "tp": 5 }
 ]

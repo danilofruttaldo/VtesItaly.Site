@@ -38,6 +38,7 @@ const links = (post.data.links ?? [])
 interface LeagueStanding {
   rank: number;
   name: string;
+  vekn?: string;
   fp?: number | null;
   lp?: number;
   gw: number;
@@ -368,7 +369,10 @@ function fmt(n: number): string {
                   ]}
                 >
                   <td class="tc">{s.rank}</td>
-                  <td>{anonymizeName(s.name)}</td>
+                  <td>
+                    {anonymizeName(s.name)}
+                    {s.vekn && <span class="vekn-id">{s.vekn}</span>}
+                  </td>
                   <td class="tc">{s.gw}</td>
                   <td class="tc">{fmt(s.vp)}</td>
                   {hasFvp && <td class="tc">{s.fvp != null ? fmt(s.fvp) : ''}</td>}
@@ -402,7 +406,10 @@ function fmt(n: number): string {
                   ]}
                 >
                   <td class="tc">{s.rank}</td>
-                  <td>{anonymizeName(s.name)}</td>
+                  <td>
+                    {anonymizeName(s.name)}
+                    {s.vekn && <span class="vekn-id">{s.vekn}</span>}
+                  </td>
                   <td class="tc">{s.gw}</td>
                   <td class="tc">{fmt(s.vp)}</td>
                   {hasFp && <td class="tc">{s.fp != null ? fmt(s.fp) : ''}</td>}

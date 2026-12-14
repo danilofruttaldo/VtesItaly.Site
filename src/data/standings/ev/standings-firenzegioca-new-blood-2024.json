@@ -1,14 +1,14 @@
 [
-  { "rank": 1, "name": "Davide B.", "gw": 1, "vp": 5, "fvp": 4, "tp": 132 },
-  { "rank": 2, "name": "Gabriele B.", "gw": 1, "vp": 5, "fvp": 1, "tp": 62 },
-  { "rank": 2, "name": "Paolo T.", "gw": 1, "vp": 4, "fvp": 0, "tp": 54 },
-  { "rank": 2, "name": "Alessandro Donati", "gw": 1, "vp": 3, "fvp": 0, "tp": 50 },
-  { "rank": 2, "name": "Emiliano P.", "gw": 1, "vp": 2, "fvp": 0, "tp": 46 },
-  { "rank": 6, "name": "Cristiano F.", "gw": 1, "vp": 2, "fvp": null, "tp": 21 },
-  { "rank": 7, "name": "Lorenzo Ferri", "gw": 0, "vp": 1, "fvp": null, "tp": 9 },
-  { "rank": 8, "name": "Leonardo Bensi", "gw": 0, "vp": 1, "fvp": null, "tp": 9 },
-  { "rank": 8, "name": "Luca T.", "gw": 0, "vp": 1, "fvp": null, "tp": 9 },
-  { "rank": 10, "name": "Niccolò P.", "gw": 0, "vp": 0, "fvp": null, "tp": 5 },
-  { "rank": 11, "name": "Francesco L.", "gw": 0, "vp": 0, "fvp": null, "tp": 5 },
-  { "rank": 11, "name": "Maria F.", "gw": 0, "vp": 0, "fvp": null, "tp": 5 }
+  { "rank": 1, "name": "Davide B.", "vekn": "4740041", "gw": 1, "vp": 5, "fvp": 4, "tp": 132 },
+  { "rank": 2, "name": "Gabriele B.", "vekn": "9970001", "gw": 1, "vp": 5, "fvp": 1, "tp": 62 },
+  { "rank": 2, "name": "Paolo T.", "vekn": "4740015", "gw": 1, "vp": 4, "fvp": 0, "tp": 54 },
+  { "rank": 2, "name": "Alessandro D.", "vekn": "4740000", "gw": 1, "vp": 3, "fvp": 0, "tp": 50 },
+  { "rank": 2, "name": "Emiliano P.", "vekn": "7910020", "gw": 1, "vp": 2, "fvp": 0, "tp": 46 },
+  { "rank": 6, "name": "Cristiano F.", "vekn": "4740016", "gw": 1, "vp": 2, "fvp": null, "tp": 21 },
+  { "rank": 7, "name": "Lorenzo F.", "vekn": "6360002", "gw": 0, "vp": 1, "fvp": null, "tp": 9 },
+  { "rank": 8, "name": "Leonardo B.", "vekn": "4740014", "gw": 0, "vp": 1, "fvp": null, "tp": 9 },
+  { "rank": 8, "name": "Luca T.", "vekn": "4740029", "gw": 0, "vp": 1, "fvp": null, "tp": 9 },
+  { "rank": 10, "name": "Niccolò P.", "vekn": "9970019", "gw": 0, "vp": 0, "fvp": null, "tp": 5 },
+  { "rank": 11, "name": "Francesco L.", "vekn": "7910023", "gw": 0, "vp": 0, "fvp": null, "tp": 5 },
+  { "rank": 11, "name": "Maria F.", "vekn": "9970020", "gw": 0, "vp": 0, "fvp": null, "tp": 5 }
 ]

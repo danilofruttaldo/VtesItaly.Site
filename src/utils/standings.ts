@@ -5,6 +5,7 @@ import { formatLocalDate } from './i18n';
 export interface Standing {
   rank: number;
   name: string;
+  vekn?: string;
   gw: number;
   vp: number;
   fvp: number | null;
@@ -53,6 +54,13 @@ function cardStandingsUrl(data: {
   return (main ?? withStandings[0])?.standingsUrl;
 }
 
+/** A player as written outside a table (archive cards, albo d'oro):
+ *  "Mario R. (1234567)", or just the name when the V:EKN ID is unknown. */
+export function playerWithVekn(name: string, vekn?: string | null): string {
+  const short = anonymizeName(name);
+  return vekn ? `${short} (${vekn})` : short;
+}
+
 /** Extracts archive card metadata (winner, player count) from a post's standings data. */
 export function getCardMeta(
   post: { data: { events?: { date: Date; name?: string; standingsUrl?: string }[]; standingsUrl?: string } },
@@ -67,7 +75,7 @@ export function getCardMeta(
   if (data.length > 0) {
     players = data.length;
     const first = data.find((s) => s.rank === 1);
-    if (first) winner = anonymizeName(first.name);
+    if (first) winner = playerWithVekn(first.name, first.vekn);
   }
   return { eventDate, winner, players };
 }

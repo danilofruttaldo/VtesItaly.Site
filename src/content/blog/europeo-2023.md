@@ -6,6 +6,7 @@ category: 'europeo'
 city: 'Barcellona'
 players: 269
 winner: 'Jonas S.'
+winnerVekn: '8090005'
 excerpt: 'Campionato Europeo di VTES 2023 a Barcellona (Spagna): campione Jonas S.'
 events:
   - name: 'SIDE EVENT: Last Chance Qualifier'

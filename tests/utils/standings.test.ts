@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import type { Standing } from '../../src/utils/standings';
-import { getCardMeta } from '../../src/utils/standings';
+import { getCardMeta, playerWithVekn } from '../../src/utils/standings';
 
 const fakeStandings: Standing[] = [
   { rank: 1, name: 'Federico Pin', gw: 3, vp: 9, fvp: 1.5, tp: 180 },
@@ -99,5 +99,35 @@ describe('getCardMeta', () => {
       'it',
     );
     expect(meta.players).toBe(0);
+  });
+});
+
+describe('playerWithVekn', () => {
+  it('writes the short name followed by the V:EKN ID', () => {
+    expect(playerWithVekn('Mario R.', '1234567')).toBe('Mario R. (1234567)');
+  });
+
+  it('shortens a full name before adding the ID', () => {
+    expect(playerWithVekn('Mario Rossi', '1234567')).toBe('Mario R. (1234567)');
+  });
+
+  it('keeps the short name alone when the ID is unknown', () => {
+    expect(playerWithVekn('Anna V.')).toBe('Anna V.');
+    expect(playerWithVekn('Anna V.', null)).toBe('Anna V.');
+  });
+});
+
+describe('getCardMeta with V:EKN IDs', () => {
+  it('adds the winner ID on the archive card', () => {
+    const meta = getCardMeta(
+      { data: { events: [{ date: new Date('2026-12-13') }], standingsUrl: '/ev/x/standings-x.json' } },
+      {
+        '/src/data/standings/ev/standings-x.json': {
+          default: [{ rank: 1, name: 'Mario R.', vekn: '1234567', gw: 1, vp: 3.5, fvp: 1.5, tp: 143 }],
+        },
+      },
+      'it',
+    );
+    expect(meta.winner).toBe('Mario R. (1234567)');
   });
 });

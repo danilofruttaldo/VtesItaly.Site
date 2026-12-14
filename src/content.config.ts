@@ -207,6 +207,11 @@ const europeoSchema = z.object({
   city: z.string(),
   players: z.number().optional(),
   winner: z.string().optional(),
+  // The champion's V:EKN ID, shown beside the short name in the archive.
+  winnerVekn: z
+    .string()
+    .regex(/^\d{7}$/)
+    .optional(),
   // Only the year is known (the earliest editions): the archive shows it alone.
   dateApprox: z.boolean().optional(),
   // An edition with a full programme (the latest ones) uses the GP/NC event

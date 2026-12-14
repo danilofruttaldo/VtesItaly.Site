@@ -6,6 +6,7 @@ category: 'europeo'
 city: 'Vilnius'
 players: 196
 winner: 'Héctor O.'
+winnerVekn: '4960048'
 featuredImage: '/images/europeo/ec-2026-day-2.webp'
 poster: '/images/europeo/ec-2026-day-2.webp'
 excerpt: "2026 VTES European Championship in Vilnius (Lithuania): champion Héctor O. The weekend's SuperGP goes to an Italian player, Diego D."

@@ -5,6 +5,7 @@ endDate: 2008-09-21
 category: 'europeo'
 city: 'Praga'
 winner: 'Ján H.'
+winnerVekn: '3090034'
 excerpt: 'Campionato Europeo di VTES 2008 a Praga (Repubblica Ceca): campione Ján H.'
 events:
   - name: 'MAIN EVENT: EC 2008 Day 2'

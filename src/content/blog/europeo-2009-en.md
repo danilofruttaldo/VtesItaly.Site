@@ -6,6 +6,7 @@ category: 'europeo'
 city: 'Palma de Mallorca'
 players: 50
 winner: 'Martin W.'
+winnerVekn: '3340035'
 excerpt: '2009 VTES European Championship in Palma de Mallorca (Spain): champion Martin W.'
 events:
   - name: 'SIDE EVENT: Last Chance Qualifier'

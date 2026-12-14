@@ -6,6 +6,7 @@ category: 'europeo'
 city: 'Genova'
 players: 89
 winner: 'Pau V.'
+winnerVekn: '1001769'
 excerpt: 'Campionato Europeo di VTES 2016 a Genova (Italia): campione Pau V.'
 events:
   - name: 'MAIN EVENT: EC 2016 Day 1'

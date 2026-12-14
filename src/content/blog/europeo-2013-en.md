@@ -6,6 +6,7 @@ category: 'europeo'
 city: 'Stockholm'
 players: 99
 winner: 'Hugh A.'
+winnerVekn: '8180022'
 excerpt: '2013 VTES European Championship in Stockholm (Sweden): champion Hugh A.'
 events:
   - name: 'MAIN EVENT: EC 2013 Day 1'

@@ -6,6 +6,7 @@ category: 'europeo'
 city: 'Göteborg'
 players: 90
 winner: 'Ferenc V.'
+winnerVekn: '3540019'
 excerpt: 'Campionato Europeo di VTES 2007 a Göteborg (Svezia): campione Ferenc V.'
 events:
   - name: 'MAIN EVENT: EC 2007 Day 1'

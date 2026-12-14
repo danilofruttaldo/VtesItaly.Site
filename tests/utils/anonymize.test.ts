@@ -7,7 +7,7 @@ describe('anonymizeName', () => {
   });
 
   it('initialises the surname for two-word names', () => {
-    expect(anonymizeName('Filippo Mengoli')).toBe('Filippo M.');
+    expect(anonymizeName('Mario Verdi')).toBe('Mario V.');
     expect(anonymizeName('Anna Rossi')).toBe('Anna R.');
   });
 
@@ -16,7 +16,7 @@ describe('anonymizeName', () => {
   });
 
   it('uses the particle initial when the second-to-last word is an Italian particle', () => {
-    expect(anonymizeName('Diego Di Nicolantonio')).toBe('Diego D.');
+    expect(anonymizeName('Paolo Di Stefano')).toBe('Paolo D.');
     expect(anonymizeName('Marco Della Rocca')).toBe('Marco D.');
     expect(anonymizeName('Luca De Santis')).toBe('Luca D.');
     expect(anonymizeName('Giulio Dei Conti')).toBe('Giulio D.');

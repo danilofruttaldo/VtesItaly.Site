@@ -6,6 +6,7 @@ category: 'europeo'
 city: 'Mannheim'
 players: 111
 winner: 'Arnaud B.'
+winnerVekn: '3200192'
 excerpt: '2014 VTES European Championship in Mannheim (Germany): champion Arnaud B.; the Italian Nicola L. at the final table.'
 events:
   - name: 'MAIN EVENT: EC 2014 Day 1'

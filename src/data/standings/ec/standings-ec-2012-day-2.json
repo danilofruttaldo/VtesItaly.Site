@@ -1,5 +1,5 @@
 [
-  { "rank": 1, "name": "Isak B.", "vekn": "3380058", "gw": 1, "vp": 5.5, "fvp": 1.5, "tp": 293 },
+  { "rank": 1, "name": "Isak E.", "vekn": "3380058", "gw": 1, "vp": 5.5, "fvp": 1.5, "tp": 293 },
   { "rank": 2, "name": "Benoît M.", "vekn": "1004188", "gw": 1, "vp": 5.5, "fvp": 1.5, "tp": 122 },
   { "rank": 2, "name": "Tomasz I.", "vekn": "1002225", "gw": 1, "vp": 4, "fvp": 0.5, "tp": 112 },
   { "rank": 2, "name": "Tiago B.", "vekn": "8671027", "gw": 1, "vp": 6, "fvp": 0, "tp": 118 },
@@ -18,7 +18,7 @@
   { "rank": 17, "name": "Gildas L.", "vekn": "1002971", "gw": 0, "vp": 2.5, "fvp": null, "tp": 15 },
   { "rank": 17, "name": "Hugh A.", "vekn": "8180022", "gw": 0, "vp": 2.5, "fvp": null, "tp": 15 },
   { "rank": 19, "name": "Radoslaw S.", "vekn": "1003078", "gw": 0, "vp": 2.5, "fvp": null, "tp": 15 },
-  { "rank": 20, "name": "Sebestyen B.", "vekn": "2020046", "gw": 0, "vp": 2, "fvp": null, "tp": 13 },
+  { "rank": 20, "name": "Balázs S.", "vekn": "2020046", "gw": 0, "vp": 2, "fvp": null, "tp": 13 },
   { "rank": 21, "name": "Thomas G.", "vekn": "3200215", "gw": 0, "vp": 2, "fvp": null, "tp": 13 },
   { "rank": 21, "name": "Randal R.", "vekn": "3382226", "gw": 0, "vp": 2, "fvp": null, "tp": 13 },
   { "rank": 23, "name": "Kristofer Å.", "vekn": "8090017", "gw": 0, "vp": 1.5, "fvp": null, "tp": 11 },

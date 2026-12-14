@@ -21,7 +21,7 @@
   { "rank": 19, "name": "Petr M.", "vekn": "1003030", "gw": 1, "vp": 4.5, "fvp": null, "tp": 31 },
   { "rank": 21, "name": "Niina L.", "vekn": "4970006", "gw": 1, "vp": 4.5, "fvp": null, "tp": 31 },
   { "rank": 22, "name": "Maciej F.", "vekn": "1006065", "gw": 1, "vp": 4, "fvp": null, "tp": 29 },
-  { "rank": 23, "name": "Galo G.", "vekn": "3140002", "gw": 1, "vp": 4, "fvp": null, "tp": 29 },
+  { "rank": 23, "name": "Galo H.", "vekn": "3140002", "gw": 1, "vp": 4, "fvp": null, "tp": 29 },
   { "rank": 24, "name": "Seppo L.", "vekn": "3530087", "gw": 1, "vp": 4, "fvp": null, "tp": 29 },
   { "rank": 24, "name": "Juha L.", "vekn": "8460001", "gw": 1, "vp": 4, "fvp": null, "tp": 29 },
   { "rank": 26, "name": "Kalle B.", "vekn": "3260012", "gw": 1, "vp": 4, "fvp": null, "tp": 29 },
@@ -74,7 +74,7 @@
   { "rank": 72, "name": "Joona T.", "vekn": "9350038", "gw": 0, "vp": 0.5, "fvp": null, "tp": 7 },
   { "rank": 74, "name": "Jan S.", "vekn": "3260034", "gw": 0, "vp": 0, "fvp": null, "tp": 5 },
   { "rank": 75, "name": "Dario C.", "vekn": "3020105", "gw": 0, "vp": 0, "fvp": null, "tp": 5 },
-  { "rank": 75, "name": "Riegler A.", "vekn": "3340110", "gw": 0, "vp": 0, "fvp": null, "tp": 5 },
+  { "rank": 75, "name": "Arnold R.", "vekn": "3340110", "gw": 0, "vp": 0, "fvp": null, "tp": 5 },
   { "rank": 75, "name": "Peter H.", "vekn": "3380059", "gw": 0, "vp": 0, "fvp": null, "tp": 5 },
   { "rank": 75, "name": "Joel T.", "vekn": "3870042", "gw": 0, "vp": 0, "fvp": null, "tp": 5 },
   { "rank": 75, "name": "Luca L.", "vekn": "4740013", "gw": 0, "vp": 0, "fvp": null, "tp": 5 },
@@ -83,5 +83,5 @@
   { "rank": 82, "name": "Bram S.", "vekn": "1820002", "gw": 0, "vp": 0, "fvp": null, "tp": 5 },
   { "rank": 82, "name": "Norm B.", "vekn": "2810001", "gw": 0, "vp": 0, "fvp": null, "tp": 5 },
   { "rank": 82, "name": "Karri M.", "vekn": "3070164", "gw": 0, "vp": 0, "fvp": null, "tp": 5 },
-  { "rank": 82, "name": "José A.", "vekn": "3190100", "gw": 0, "vp": 0, "fvp": null, "tp": 5 }
+  { "rank": 82, "name": "José P.", "vekn": "3190100", "gw": 0, "vp": 0, "fvp": null, "tp": 5 }
 ]

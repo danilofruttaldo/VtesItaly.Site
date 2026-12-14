@@ -3,7 +3,7 @@
   { "rank": 2, "name": "Oko", "vekn": "3070099", "gw": 2, "vp": 7, "fvp": 0, "tp": 136 },
   { "rank": 2, "name": "Michael H.", "vekn": "3382224", "gw": 2, "vp": 7, "fvp": 0, "tp": 136 },
   { "rank": 2, "name": "Peitsa S.", "vekn": "1004319", "gw": 1, "vp": 4.5, "fvp": 0, "tp": 118 },
-  { "rank": 5, "name": "Raúl G.", "vekn": "3600011", "gw": 1, "vp": 4.5, "fvp": null, "tp": 31 },
+  { "rank": 5, "name": "Raúl O.", "vekn": "3600011", "gw": 1, "vp": 4.5, "fvp": null, "tp": 31 },
   { "rank": 6, "name": "Tero A.", "vekn": "8460002", "gw": 1, "vp": 4, "fvp": null, "tp": 29 },
   { "rank": 7, "name": "Pär-Ola D.", "vekn": "1750018", "gw": 1, "vp": 4, "fvp": null, "tp": 29 },
   { "rank": 8, "name": "Mårten C.", "vekn": "2870010", "gw": 1, "vp": 4, "fvp": null, "tp": 29 },
@@ -46,6 +46,6 @@
   { "rank": 44, "name": "Ricardo M.", "vekn": "8671041", "gw": 0, "vp": 0, "fvp": null, "tp": 5 },
   { "rank": 46, "name": "Kalle B.", "vekn": "3260012", "gw": 0, "vp": 0, "fvp": null, "tp": 5 },
   { "rank": 46, "name": "Ferenc V.", "vekn": "3540019", "gw": 0, "vp": 0, "fvp": null, "tp": 5 },
-  { "rank": 48, "name": "José M.", "vekn": "1005009", "gw": 0, "vp": 0, "fvp": null, "tp": 5 },
+  { "rank": 48, "name": "José R.", "vekn": "1005009", "gw": 0, "vp": 0, "fvp": null, "tp": 5 },
   { "rank": 48, "name": "Oskar L.", "vekn": "8090065", "gw": 0, "vp": 0, "fvp": null, "tp": 5 }
 ]

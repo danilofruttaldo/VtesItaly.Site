@@ -5,7 +5,7 @@ category: 'comunita'
 tags: ['trento', 'torneo']
 featuredImage: '/images/comunita/trento/concilio-di-pergine-2026.webp'
 poster: '/images/comunita/trento/concilio-di-pergine-2026.webp'
-excerpt: "All'ombra del Castello, 2ª edizione – Kindred vs Garou: si è giocato a Pergine Valsugana (TN) sabato 13 giugno 2026, nell'ambito di Pergine Comics. Vince Adriano A.!"
+excerpt: "All'ombra del Castello, 2ª edizione – Kindred vs Garou: si è giocato a Pergine Valsugana (TN) sabato 13 giugno 2026, a Pergine Comics. Vince Adriano A.!"
 seoTitle: 'Concilio di Pergine 2026 – Kindred vs Garou'
 venue:
   name: 'Pergine Comics'

@@ -134,7 +134,7 @@
     "ongoing_event_label": "Oggi",
     "all_articles": "Tutti gli articoli della Comunità",
     "domains_title": "Trova il tuo Principato",
-    "domains_subtitle": "15 città in tutta Italia dove si gioca a VTES. Trova quella più vicina a te.",
+    "domains_subtitle": "{count} principati in tutta Italia dove si gioca a VTES. Trova il più vicino a te.",
     "all_domains": "Tutti i Principati"
   },
   "community": {

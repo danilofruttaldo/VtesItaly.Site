@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import Calendar from './Calendar.astro';
 import PageHero from './PageHero.astro';
 import PostCard from './PostCard.astro';
-import { cities } from '../data/cities';
+import { activeCities } from '../data/cities';
 import { getCollection } from 'astro:content';
 import { mainPages } from '../data/pages';
 import { filterByLocale, useTranslations, type Locale } from '../utils/i18n';
@@ -129,9 +129,9 @@ const buildWindowSet = new Set(buildWindow.entries);
   <section class="section">
     <div class="container container--narrow">
       <h2 class="section-title">{t.home.domains_title}</h2>
-      <p class="section-subtitle">{t.home.domains_subtitle}</p>
+      <p class="section-subtitle">{t.home.domains_subtitle.replace('{count}', String(activeCities.length))}</p>
       <div class="cities-quicklinks">
-        {cities.map((city) => (
+        {activeCities.map((city) => (
           <a href={`${domainsHref}${city.slug[locale]}/`}>{city.name[locale]}</a>
         ))}
       </div>

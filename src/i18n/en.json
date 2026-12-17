@@ -144,7 +144,7 @@
     "all_articles": "All community posts",
     "all_domains": "All Domains",
     "domains_title": "Find your Domain",
-    "domains_subtitle": "15 cities across Italy where VTES is played. Find the one closest to you."
+    "domains_subtitle": "{count} domains across Italy where VTES is played. Find the one closest to you."
   },
   "community": {
     "subtitle": "Tournament reports, prereleases, contests and all the latest from the Italian VTES community.",

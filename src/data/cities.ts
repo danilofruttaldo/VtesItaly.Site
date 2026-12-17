@@ -19,6 +19,9 @@ export interface City {
   slug: Record<Locale, string>;
   name: Record<Locale, string>;
   region: string;
+  /** false: the domain is dormant. Its page stays, but it leaves the home
+   * count and quick links. Omitted means active. */
+  active?: boolean;
   prince: {
     name: string;
     alias: string;
@@ -513,3 +516,6 @@ export const cities: City[] = [
     tagId: 31,
   },
 ];
+
+/** Domains currently active: the home page counts and lists these. */
+export const activeCities: City[] = cities.filter((city) => city.active !== false);

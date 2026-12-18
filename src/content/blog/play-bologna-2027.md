@@ -37,7 +37,7 @@ Il **23, 24 e 25 aprile 2027** la comunità italiana di _Vampire: The Eternal St
 
 Tre giorni, un solo invito: **vieni a provare VTES**. Che tu non abbia mai visto il gioco o che ne abbia solo sentito parlare, troverai un tavolo pronto, i mazzi già preparati e giocatori della comunità italiana a guidarti in una partita di assaggio di 30–45 minuti. Nessuna iscrizione, nessun mazzo da portare: basta sederti.
 
-Al banchetto si alternano **giocatori di diverse città**: un'occasione per conoscere chi gioca vicino a te e scoprire dove si gioca nel tuo dominio.
+Al banchetto si alternano **giocatori di diverse città**: un'occasione per conoscere chi gioca vicino a te e scoprire dove si gioca nel tuo principato.
 
 Il **VTES** è il "cugino" più cattivo di **Vampire: The Masquerade**: stesse fazioni, stesso Mondo di Tenebra, stesso intrigo politico, ma a carte e con cinque vampiri al tavolo che fanno bleed, voto, blocco e combattimento.
 

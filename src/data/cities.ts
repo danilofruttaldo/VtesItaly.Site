@@ -188,7 +188,7 @@ export const cities: City[] = [
     },
     headerImage: '/images/headers/header-genova.webp',
     description: {
-      it: 'Community ligure con incontri su richiesta. Un dominio giovane ma in crescita, aperto a nuovi giocatori.',
+      it: 'Community ligure con incontri su richiesta. Un principato giovane ma in crescita, aperto a nuovi giocatori.',
       en: 'Ligurian community with meetups on request. A young but growing domain, open to new players.',
     },
     meetupSchedule: [],
@@ -310,7 +310,7 @@ export const cities: City[] = [
     },
     headerImage: '/images/headers/header-parma.webp',
     description: {
-      it: 'Dominio emiliano con incontri su richiesta. Contatta il Principe per organizzare partite e conoscere la community locale.',
+      it: 'Principato emiliano con incontri su richiesta. Contatta il Principe per organizzare partite e conoscere la community locale.',
       en: 'Emilian domain with meetups on request. Contact the Prince to arrange games and meet the local community.',
     },
     meetupSchedule: [
@@ -379,7 +379,7 @@ export const cities: City[] = [
     },
     headerImage: '/images/headers/header-prato.webp',
     description: {
-      it: 'Dominio toscano con ritrovi settimanali al Magic Maze. Unisciti alla community pratese ogni venerdì!',
+      it: 'Principato toscano con ritrovi settimanali al Magic Maze. Unisciti alla community pratese ogni venerdì!',
       en: 'Tuscan domain with weekly meetups at Magic Maze. Join the Prato community every Friday!',
     },
     meetupSchedule: [
@@ -431,7 +431,7 @@ export const cities: City[] = [
     },
     headerImage: '/images/headers/header-torino.webp',
     description: {
-      it: 'Dominio piemontese con incontri flessibili. Contatta il Principe per partite e informazioni sulla community torinese.',
+      it: 'Principato piemontese con incontri flessibili. Contatta il Principe per partite e informazioni sulla community torinese.',
       en: 'Piedmontese domain with flexible meetups. Contact the Prince for games and info about the Turin community.',
     },
     meetupSchedule: [],
@@ -509,7 +509,7 @@ export const cities: City[] = [
     },
     headerImage: '/images/headers/header-verona.webp',
     description: {
-      it: 'Dominio veneto con incontri flessibili. Contatta il Principe per partite e informazioni sulla community veronese.',
+      it: 'Principato veneto con incontri flessibili. Contatta il Principe per partite e informazioni sulla community veronese.',
       en: 'Venetian domain with flexible meetups. Contact the Prince for games and info about the Verona community.',
     },
     meetupSchedule: [],

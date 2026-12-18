@@ -20,7 +20,22 @@ Built with [Astro 7](https://astro.build/): static, fast, multilingual (IT/EN).
 - **GitHub Actions**: single CI workflow: audit, lint, format, typecheck, tests, build, integration smoke, site-wide page and link checks, size guard, Lighthouse, release-directory deploy over SSH with automatic rollback, post-deploy smoke test, coverage badge refresh
 - **Dependencies**: updated by hand (no Dependabot); `audit.yml` runs `npm audit --audit-level=high` every Monday and fails with GitHub's e-mail on a high-severity advisory
 
-Node: `>=24.11.0` (`engines` in `package.json`). `.nvmrc` pins the major (24) for nvm/fnm and for CI, which reads it through `setup-node`.
+## Local development
+
+No Node to install on Windows. `prepara-strumenti.ps1` downloads the Node of `.nvmrc` (only the major is written there) into `C:\src\.strumenti\node-<major>`, the folder shared by all projects in `C:\src`: no admin rights, SHA-256 checked, native ARM64 on the Surface. Deleting `.strumenti` removes everything.
+
+```powershell
+.\prepara-strumenti.ps1          # once, and after a .nvmrc bump (-Aggiorna also fetches newer patches)
+. .\prepara-strumenti.ps1        # same, and puts that Node first in PATH of the current shell
+npm ci
+npm run dev                      # http://localhost:4322
+```
+
+`-NodeArch x64` installs an x64 Node in `node-<major>-x64`, only for a native module that has no ARM64 build.
+
+In VS Code (`.vscode/`) the integrated terminal, the dev launch configuration and the tasks (`strumenti: prepara`, `test`, ...) already use `../.strumenti/node-<major>`.
+
+The Node version lives only in `.nvmrc`: CI reads it with `setup-node` (`node-version-file`), and the copies that have to repeat it (`engines` in `package.json`, the paths in `.vscode/`, the workflows) are checked by `tests/versions.test.ts`, so a bump forgotten halfway fails the tests.
 
 ## Scripts
 

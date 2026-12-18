@@ -49,12 +49,12 @@ jobs:
 
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
-          # Same major as `engines` in package.json (>=24); .nvmrc is the single
+          # Same major as `engines` in package.json; .nvmrc is the single
           # source for local tooling (nvm, fnm) and CI. setup-node caches
           # ~/.npm keyed on the lockfile, which is Node-version agnostic;
           # node_modules is never cached (npm ci rebuilds it).
           node-version-file: .nvmrc
-          # The runner may cache an older 24.x; Astro wants a recent one (engines).
+          # The runner may cache an older patch of that major; Astro wants a recent one (engines).
           check-latest: true
           cache: npm
 
@@ -99,12 +99,12 @@ jobs:
 
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
-          # Same major as `engines` in package.json (>=24); .nvmrc is the single
+          # Same major as `engines` in package.json; .nvmrc is the single
           # source for local tooling (nvm, fnm) and CI. setup-node caches
           # ~/.npm keyed on the lockfile, which is Node-version agnostic;
           # node_modules is never cached (npm ci rebuilds it).
           node-version-file: .nvmrc
-          # The runner may cache an older 24.x; Astro wants a recent one (engines).
+          # The runner may cache an older patch of that major; Astro wants a recent one (engines).
           check-latest: true
           cache: npm
 
@@ -434,7 +434,7 @@ jobs:
         with:
           # Node >= 22.18 runs the .ts import of the script (type stripping).
           node-version-file: .nvmrc
-          # The runner may cache an older 24.x; Astro wants a recent one (engines).
+          # The runner may cache an older patch of that major; Astro wants a recent one (engines).
           check-latest: true
 
       - name: Download dist artifact from ci
@@ -540,6 +540,10 @@ jobs:
         with:
           name: coverage-summary
           path: coverage
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: .nvmrc
 
       - name: Commit the badge only when the value changes
         run: |

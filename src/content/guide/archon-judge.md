@@ -136,7 +136,7 @@ Se l'organizzatore ha messo il torneo in **modalità offline**, l'evento è **bl
 
 ## 6. Coordinamento con l'organizzatore
 
-- **Briefing prima del check-in**: formato, proxy ammessi o no, decklist obbligatoria, chi fa il capo giudice, chi inserisce i punteggi.
+- **Briefing prima del check-in**: formato, proxy ammesse o no, decklist obbligatoria, chi fa il capo giudice, chi inserisce i punteggi.
 - **Concordate chi sovrascrive**: la sovrascrittura resta tracciata con il commento di chi l'ha emessa; meglio che sia una persona sola a farlo, per coerenza.
 - **Annunci**: se l'evento ne ha bisogno (chiamate a tavolo, tempi), usateli: compaiono sulla pagina di tutti e negli eventi online sono l'unico canale certo.
 - **Fine torneo**: passa all'organizzatore l'elenco delle sanzioni con il contesto, così può informarne il National Coordinator se rilevante.

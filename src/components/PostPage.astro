@@ -81,6 +81,8 @@ const gpStatus = isEventPage ? computeEventStatus(new Date(eventDateStr), eventE
 // Every tournament called off: a fixed "Annullato", no date-driven status
 // (no data-event-date, so the browser script leaves it alone).
 const eventCancelled = isEventPage && allEventsCancelled(post.data.events);
+// A GP/NC edition announced without a date: fixed "In arrivo", and no date shown.
+const comingSoon = 'comingSoon' in post.data && !!post.data.comingSoon;
 const communityCity = isCommunityEvent || isLeague ? cities.find((c) => post.data.tags.includes(c.slug.it)) : null;
 const usePageHero = isTourWithStages || isEventPage;
 // On an event page the poster, not the banner above it, is the LCP image.
@@ -177,7 +179,8 @@ const pageMeta =
             </span>
           )}
           {eventCancelled && !isLeague && <span class="post__status post__status--finished">{t.status.cancelled}</span>}
-          {isEventPage && !isLeague && !eventCancelled && gpStatus && (
+          {comingSoon && <span class="post__status post__status--active">{t.tour.coming_soon}</span>}
+          {isEventPage && !isLeague && !eventCancelled && !comingSoon && gpStatus && (
             <span
               class:list={['post__status', gpStatus === 'past' ? 'post__status--finished' : 'post__status--active']}
               data-event-date={eventDateStr}
@@ -201,9 +204,11 @@ const pageMeta =
           <span class="post__category">{label}</span>
           {typeLabel && <span class="post__type-tag">{typeLabel}</span>}
         </div>
-        <time class="post__date" datetime={isoDay(post.data.date)}>
-          {formatLocalDate(post.data.date, locale)}
-        </time>
+        {!comingSoon && (
+          <time class="post__date" datetime={isoDay(post.data.date)}>
+            {formatLocalDate(post.data.date, locale)}
+          </time>
+        )}
       </div>
       {post.data.tags &&
         post.data.tags.filter((t) => !['contest', 'torneo', 'lega', 'prerelease', 'annuncio'].includes(t)).length >

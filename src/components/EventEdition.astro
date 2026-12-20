@@ -105,6 +105,17 @@ const isSignupUrl = (url: string) => /^https:\/\/(forms\.gle\/|docs\.google\.com
 // (Calendar.astro): no Archon button for it, and no form once every one is.
 const signupEvents = postEvents.filter((ev) => ev.archonUrl && !ev.cancelled);
 const shownLinks = allEventsCancelled(postEvents) ? links.filter((l) => !isSignupUrl(l.url)) : links;
+// A GP/NC edition announced ahead (comingSoon): a short info card (venue, date,
+// programme), "da definire" where nothing is known yet; the other rows come with the data.
+const comingSoon = 'comingSoon' in post.data && !!post.data.comingSoon;
+const comingSoonRows: [string, string][] =
+  comingSoon && (post.data.category === 'grand-prix' || post.data.category === 'nazionale')
+    ? [
+        [t.gp.venue_label, post.data.comingSoonVenue || t.gp.to_be_defined],
+        [t.gp.date_label, post.data.comingSoonDate || t.gp.to_be_defined],
+        [t.gp.program_label, t.gp.to_be_defined],
+      ]
+    : [];
 ---
 
 {/* Poster / locandina */}
@@ -160,6 +171,13 @@ const shownLinks = allEventsCancelled(postEvents) ? links.filter((l) => !isSignu
 
 {/* Info di servizio */}
 <div class="gp-info">
+  {comingSoon &&
+    comingSoonRows.map(([label, value]) => (
+      <div class="gp-row">
+        <span class="gp-label">{label}</span>
+        <span class="gp-value">{value}</span>
+      </div>
+    ))}
   {post.data.venue && (
     <div class="gp-row">
       <span class="gp-label">{t.gp.venue_label}</span>

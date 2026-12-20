@@ -350,6 +350,8 @@ export function getCommunityTimeline(posts: CollectionEntry<'blog'>[], locale: L
       continue;
     }
 
+    // An edition announced without a date (comingSoon) has no day to show yet.
+    if ('comingSoon' in post.data && post.data.comingSoon) continue;
     const postDate = new Date(post.data.date);
     if (isNaN(postDate.getTime())) continue;
     const startIso = isoDate(postDate);

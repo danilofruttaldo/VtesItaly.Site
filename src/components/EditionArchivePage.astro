@@ -49,6 +49,8 @@ const CurrentContent =
 const pastEditions = posts.filter((p) => p !== current);
 
 const status = current ? computeEventStatus(new Date(startOf(current)), endOf(current)) : null;
+// Announced without a date (comingSoon): a fixed "In arrivo", no date for the browser script.
+const comingSoon = !!current && 'comingSoon' in current.data && !!current.data.comingSoon;
 
 // import.meta.glob takes literal patterns only: one per archive, picked by slug.
 type StandingsModules = Record<string, { default: Standing[] }>;
@@ -94,16 +96,20 @@ const allStandings = standingsBySlug[slug];
       <div class="container">
         <div class="edition-header">
           <h2 class="edition-title">{current.data.title}</h2>
-          <span
-            class="edition-label-tag"
-            data-event-date={startOf(current)}
-            data-event-end-date={endOf(current)}
-            data-label-live={t.status.live}
-            data-label-upcoming={t.status.upcoming}
-            data-label-past={t.status.past}
-          >
-            {status === 'live' ? t.status.live : status === 'upcoming' ? t.status.upcoming : t.status.past}
-          </span>
+          {comingSoon ? (
+            <span class="edition-label-tag">{t.tour.coming_soon}</span>
+          ) : (
+            <span
+              class="edition-label-tag"
+              data-event-date={startOf(current)}
+              data-event-end-date={endOf(current)}
+              data-label-live={t.status.live}
+              data-label-upcoming={t.status.upcoming}
+              data-label-past={t.status.past}
+            >
+              {status === 'live' ? t.status.live : status === 'upcoming' ? t.status.upcoming : t.status.past}
+            </span>
+          )}
         </div>
         {CurrentContent ? (
           <>

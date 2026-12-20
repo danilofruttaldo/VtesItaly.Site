@@ -165,21 +165,31 @@ function requireEarlyDeadlineDate(data: { earlyDeadline?: string; earlyDeadlineD
   }
 }
 
-// Grand Prix & Nazionale: full event pages, same shape
+// Grand Prix & Nazionale: full event pages, same shape.
+// `comingSoon`: an edition announced before its details exist (city, month).
+// Poster, venue, programme, prices and contacts may then be missing; the page
+// shows "In arrivo" with no date, and the edition stays out of the home
+// timeline and the principato cards (its `date` only orders the archive).
+// Without the flag every one of them is required, as before.
 const editionSchema = <C extends 'grand-prix' | 'nazionale'>(category: C) =>
   z
     .object({
       ...baseFields,
       category: z.literal(category),
-      poster: z.string(),
-      venue: venueFullSchema,
-      events: z.array(eventSchema).min(1),
-      pricing: z.array(pricingSchema),
-      payment: z.string(),
+      comingSoon: z.boolean().optional(),
+      // What is already known of a comingSoon edition ("Firenze", "fine settembre 2027"):
+      // shown in its info card, where every other row reads TBD.
+      comingSoonVenue: z.string().optional(),
+      comingSoonDate: z.string().optional(),
+      poster: z.string().optional(),
+      venue: venueFullSchema.optional(),
+      events: z.array(eventSchema).optional().default([]),
+      pricing: z.array(pricingSchema).optional().default([]),
+      payment: z.string().optional(),
       registration: z.string().optional(),
-      contact: z.string(),
-      hotel: z.array(hotelSchema),
-      prizes: z.union([z.string(), z.array(z.string())]),
+      contact: z.string().optional(),
+      hotel: z.array(hotelSchema).optional().default([]),
+      prizes: z.union([z.string(), z.array(z.string())]).optional(),
       // Optional at post level: multi-tournament pages carry the standings on the
       // matching `events[]` entry instead, so each table is titled with its own
       // tournament. Announcement posts have no standings at all yet.
@@ -193,7 +203,17 @@ const editionSchema = <C extends 'grand-prix' | 'nazionale'>(category: C) =>
       streamingLabel: z.string().optional(),
       stages: z.array(stageSchema).optional(),
     })
-    .superRefine(requireEarlyDeadlineDate);
+    .superRefine(requireEarlyDeadlineDate)
+    .superRefine((data, ctx) => {
+      if (data.comingSoon) return;
+      const missing: string[] = (['poster', 'venue', 'payment', 'contact', 'prizes'] as const).filter(
+        (k) => data[k] === undefined,
+      );
+      if (data.events.length === 0) missing.push('events');
+      for (const k of missing) {
+        ctx.addIssue({ code: 'custom', path: [k], message: `${k} is required (or set comingSoon: true).` });
+      }
+    });
 
 const grandPrixSchema = editionSchema('grand-prix');
 

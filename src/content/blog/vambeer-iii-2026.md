@@ -35,7 +35,7 @@ locale: it
 
 Torna **Vambeer**, terza edizione: sabato **24 ottobre 2026** si gioca al **Wild Rover Irish Pub** di Manzolino, Castelfranco Emilia, dalle **9:30** fino alla finale di fine pomeriggio.
 
-Torneo **Standard** con proxy ammessi, iscrizione **10 €** e premi in base al numero di partecipanti.
+Torneo **Standard** con proxy ammesse, iscrizione **10 €** e premi in base al numero di partecipanti.
 
 ## Pranzo
 

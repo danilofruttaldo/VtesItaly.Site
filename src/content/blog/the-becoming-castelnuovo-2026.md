@@ -26,6 +26,6 @@ standingsUrl: '/ev/the-becoming-2026/standings-the-becoming-2026.json'
 locale: it
 ---
 
-**The Becoming**: torneo VTES Standard a **Castelnuovo di Garfagnana** domenica **13 dicembre 2026**, dalle 9:30 alle 18:30: due round più finale, proxy ammessi.
+**The Becoming**: torneo VTES Standard a **Castelnuovo di Garfagnana** domenica **13 dicembre 2026**, dalle 9:30 alle 18:30: due round più finale, proxy ammesse.
 
 Si gioca alla **Garfaludica APS – Tana dei Goblin**. I posti sono limitati a **15–20 giocatori**: prima di iscrivervi contattate l'organizzatore.

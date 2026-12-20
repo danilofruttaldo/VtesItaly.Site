@@ -175,6 +175,8 @@
   "gp": {
     "archive": "Archivio",
     "venue_label": "Sede",
+    "date_label": "Data",
+    "to_be_defined": "da definire",
     "program_label": "Programma",
     "schedule_label": "Orari",
     "registration_label": "Iscrizione",

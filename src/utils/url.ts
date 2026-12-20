@@ -100,6 +100,8 @@ export function buildCityCards(
       continue;
     }
 
+    // An edition announced without a date (comingSoon) waits for its card.
+    if ('comingSoon' in post.data && post.data.comingSoon) continue;
     const cancelled = allEventsCancelled(post.data.events);
     out.push({
       href: hrefBuilder(post),

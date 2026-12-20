@@ -184,6 +184,8 @@
   "gp": {
     "archive": "Archive",
     "venue_label": "Venue",
+    "date_label": "Date",
+    "to_be_defined": "to be announced",
     "program_label": "Program",
     "schedule_label": "Schedule",
     "registration_label": "Registration",

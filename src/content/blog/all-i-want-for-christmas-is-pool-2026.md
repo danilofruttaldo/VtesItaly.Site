@@ -45,6 +45,14 @@ locale: it
 
 **ALL I WANT FOR CHRISTMAS IS POOL**: torneo natalizio VTES sabato **19 dicembre 2026** al **Circolo Barbanera** di Bologna (BO).
 
+## Com'è andata
+
+In **34** al Circolo Barbanera per chiudere l'anno: un numero importante per una comunità in crescita. Ha vinto **Federico Neri** con un mazzo **Nosferatu**; al tavolo finale con lui Arturo Parise, Miro Albertazzi, Federico Ferrarini e Tommaso Chiodi. Classifica completa qui sotto.
+
+Durante la giornata è arrivato anche un annuncio per il 2027: **Nazionale a Verona ad aprile** e **Grand Prix a Firenze a fine settembre**.
+
+## Il torneo
+
 Con l'arrivo del Natale la community di Bologna si prepara a festeggiare con tutta la città e con gli ospiti degli altri principati, in piena tradizione natalizia: il ritrovo prevede uno **scambio di regali** tra i partecipanti, direttamente dalle mani di **Babbo Natale** in persona!
 
 Formato **Standard** con **proxy ammesse**, **2 round e finale**. Iscrizione 10 €, in contanti sul posto o via PayPal. Griglia premi ricca come sempre.

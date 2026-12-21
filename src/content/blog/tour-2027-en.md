@@ -42,7 +42,6 @@ stages:
   - name: 'MILANO'
     number: 4
     date: 2027-05-15
-    hideDate: true
     cities: ['milano']
     image: '/tour/tour-2027/tour-2027-004.webp'
   # Da svelare dopo la tappa precedente: name: 'JULIET PARR'

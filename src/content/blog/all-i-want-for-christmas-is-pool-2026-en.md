@@ -19,6 +19,7 @@ events:
     proxies: true
     rounds: 2
     archonUrl: 'https://archon.vekn.net/tournaments/01a13ada-a5cb-73af-8afe-fd2e9bd63e89'
+standingsUrl: '/ev/all-i-want-for-christmas-is-pool-2026/standings-all-i-want-for-christmas-is-pool-2026.json'
 schedule:
   - time: '09:00'
     label: 'Check-in and registration'
